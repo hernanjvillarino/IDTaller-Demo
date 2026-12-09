@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDTaller · Demo</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="plataforma/favicon.svg">
+<style>
+  :root{--bg:#F4F5F7;--card:#fff;--ink:#111418;--muted:#59616B;--line:#DDE1E5;--acc:#E85D04}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+  h1{font-size:26px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:inherit;text-decoration:none}
+  a.card:hover{border-color:var(--acc)}
+  .card b{display:block;font-size:16px;margin-bottom:2px}
+  .card span{color:var(--muted);font-size:14px}
+  .tag{display:inline-block;font-size:12px;color:var(--acc);font-weight:600;margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
+  h2{font-size:15px;margin:24px 0 8px;color:var(--muted);font-weight:600}
+  .nota{margin-top:24px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<main>
+  <h1>IDTaller · Demo</h1>
+  <p class="sub">Recorré la plataforma con un taller ficticio, <b>Taller Andes</b>. Todos los datos son de ejemplo y no se guardan cambios.</p>
+
+  <div class="grid">
+    <a class="card" href="taller-andes/taller/index.html"><span class="tag">Para el taller</span><b>Panel del taller</b><span>Clientes, autos, turnos, agenda, stock, comprobantes y en vivo.</span></a>
+    <a class="card" href="taller-andes/index.html"><span class="tag">Para el público</span><b>Sitio web del taller</b><span>El sitio que IDTaller arma para cada taller, editable por secciones.</span></a>
+    <a class="card" href="taller-andes/mi-auto/index.html"><span class="tag">Para el cliente</span><b>Mi Auto</b><span>Historial, services recomendados, escaneos, ficha y turnos del cliente.</span></a>
+    <a class="card" href="plataforma/index.html"><span class="tag">IDTaller</span><b>Página de la plataforma</b><span>Qué es IDTaller y el formulario para sumar un taller.</span></a>
+  </div>
+
+  <h2>Otros casos</h2>
+  <div class="grid">
+    <a class="card" href="taller-web-propia/index.html"><span class="tag">Taller con web propia</span><b>Página de accesos</b><span>Si el taller ya tiene web, IDTaller le da solo los accesos a Mi Auto y al panel.</span></a>
+    <a class="card" href="taller-web-propia/taller/sitio/index.html"><span class="tag">Taller con web propia</span><b>Links, botón y QR</b><span>Lo que el taller pega en su web para que sus clientes entren.</span></a>
+    <a class="card" href="plataforma/admin/index.html"><span class="tag">Interno de IDTaller</span><b>Talleres y dominio propio</b><span>Alta de talleres, pausa y dominio propio con SSL automático.</span></a>
+    <a class="card" href="plataforma/admin/solicitudes/index.html"><span class="tag">Interno de IDTaller</span><b>Pedidos de alta</b><span>Lo que llega desde el formulario "Quiero sumar mi taller".</span></a>
+  </div>
+
+  <h2>Accesos directos</h2>
+  <div class="grid">
+    <a class="card" href="taller-andes/taller/sitio/index.html"><b>Editor del sitio</b><span>Secciones, textos, paletas, borrador y publicar.</span></a>
+    <a class="card" href="taller-andes/taller/vehiculos/AB123CD/index.html"><b>Ficha de un auto</b><span>VW Gol Trend con historial, escaneo OBD y recomendaciones.</span></a>
+    <a class="card" href="taller-andes/taller/agenda/index.html"><b>Agenda de la semana</b><span>Turnos pedidos y confirmados.</span></a>
+    <a class="card" href="taller-andes/taller/repuestos/index.html"><b>Stock de repuestos</b><span>Catálogo con movimientos y alertas de stock bajo.</span></a>
+  </div>
+
+  <p class="nota">Demo estática generada a partir de las pantallas reales del sistema. Los nombres, teléfonos, patentes y mails son inventados. Los botones que guardan datos están desactivados.</p>
+</main>
+</body>
+</html>
