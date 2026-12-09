@@ -1,0 +1,32 @@
+{
+  "resources/css/portal.css": {
+    "file": "assets/portal-Dr4NouLd.css",
+    "name": "portal",
+    "names": [
+      "portal.css"
+    ],
+    "src": "resources/css/portal.css",
+    "isEntry": true
+  },
+  "resources/css/sitio.css": {
+    "file": "assets/sitio-BoVJ6pMv.css",
+    "name": "sitio",
+    "names": [
+      "sitio.css"
+    ],
+    "src": "resources/css/sitio.css",
+    "isEntry": true
+  },
+  "resources/js/portal.js": {
+    "file": "assets/portal-BoJL7Mti.js",
+    "name": "portal",
+    "src": "resources/js/portal.js",
+    "isEntry": true
+  },
+  "resources/js/sitio.js": {
+    "file": "assets/sitio-CYHuwVBV.js",
+    "name": "sitio",
+    "src": "resources/js/sitio.js",
+    "isEntry": true
+  }
+}

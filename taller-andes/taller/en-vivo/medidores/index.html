@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>Medidores en vivo · Taller Andes</title>
+<meta content="noindex" name="robots"/>
+<meta content="#16191D" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="../../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="style" href="../../../build/assets/portal-Dr4NouLd.css" rel="preload"/><link as="script" href="../../../build/assets/portal-BoJL7Mti.js" rel="modulepreload"/><link href="../../../build/assets/portal-Dr4NouLd.css" rel="stylesheet"/><script src="../../../build/assets/portal-BoJL7Mti.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../index.html"><span aria-hidden="true" class="mark"></span>TALLER <b>ANDES</b> <small>TALLER</small></a>
+<div class="top-actions">
+<a class="link" href="../index.html">En vivo </a>
+<a class="link" href="../../clientes/index.html">Clientes</a> <a class="link" href="../../turnos/index.html">Turnos</a><a class="link" href="../../agenda/index.html">Agenda</a> <a class="link" href="../../repuestos/index.html">Stock</a> <a class="link" href="../../comprobantes/index.html">Comprobantes</a> <a class="link" href="../../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
+<form action="#" class="inline" method="POST"><button class="btn sm ghost" style="color:var(--bar-fg)">Salir</button></form>
+</div>
+</div>
+</header>
+<main>
+<div class="wrap" style="padding-block:28px 64px;display:flex;flex-direction:column;gap:18px">
+<div>
+<a class="muted" href="../index.html">← En vivo</a>
+<h1 style="margin-top:8px">Medidores</h1>
+<p class="muted" style="margin-top:8px">Elegí cómo se ve cada dato del escáner. Lo que guardes se aplica a todos los autos, acá y en la app del taller. El orden es el de la lista: cambialo con el número.</p>
+</div>
+<form action="#" class="box" method="POST" novalidate="">
+  <div class="medidores-edit">
+<div class="cab label"><span>Orden</span><span>Dato</span><span>Cómo se ve</span><span>Mostrar</span></div>
+<div class="fila">
+<input name="medidores[0][pid]" type="hidden" value="0C"/>
+<input aria-label="Orden de RPM" class="mono" max="999" min="0" name="medidores[0][orden]" type="number" value="1"/>
+<span><b>RPM</b> <span class="muted" style="font-size:.85rem">RPM · rpm</span></span>
+<span aria-label="Cómo se ve RPM" class="tipos" role="radiogroup">
+<label><input checked="" name="medidores[0][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[0][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[0][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[0][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[0][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[0][visible]" type="hidden" value="0"/><input checked="" name="medidores[0][visible]" type="checkbox" value="1"/><span class="sr">Mostrar RPM</span></label>
+</div>
+<div class="fila">
+<input name="medidores[1][pid]" type="hidden" value="0D"/>
+<input aria-label="Orden de Velocidad" class="mono" max="999" min="0" name="medidores[1][orden]" type="number" value="2"/>
+<span><b>Velocidad</b> <span class="muted" style="font-size:.85rem">Velocidad · km/h</span></span>
+<span aria-label="Cómo se ve Velocidad" class="tipos" role="radiogroup">
+<label><input checked="" name="medidores[1][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[1][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[1][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[1][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[1][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[1][visible]" type="hidden" value="0"/><input checked="" name="medidores[1][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Velocidad</span></label>
+</div>
+<div class="fila">
+<input name="medidores[2][pid]" type="hidden" value="05"/>
+<input aria-label="Orden de Temperatura del motor" class="mono" max="999" min="0" name="medidores[2][orden]" type="number" value="3"/>
+<span><b>Temp. motor</b> <span class="muted" style="font-size:.85rem">Temperatura del motor · °C</span></span>
+<span aria-label="Cómo se ve Temperatura del motor" class="tipos" role="radiogroup">
+<label><input name="medidores[2][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input checked="" name="medidores[2][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[2][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[2][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[2][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[2][visible]" type="hidden" value="0"/><input checked="" name="medidores[2][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Temperatura del motor</span></label>
+</div>
+<div class="fila">
+<input name="medidores[3][pid]" type="hidden" value="42"/>
+<input aria-label="Orden de Tensión de batería" class="mono" max="999" min="0" name="medidores[3][orden]" type="number" value="4"/>
+<span><b>Batería</b> <span class="muted" style="font-size:.85rem">Tensión de batería · V</span></span>
+<span aria-label="Cómo se ve Tensión de batería" class="tipos" role="radiogroup">
+<label><input name="medidores[3][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[3][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[3][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[3][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input checked="" name="medidores[3][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[3][visible]" type="hidden" value="0"/><input checked="" name="medidores[3][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Tensión de batería</span></label>
+</div>
+<div class="fila">
+<input name="medidores[4][pid]" type="hidden" value="04"/>
+<input aria-label="Orden de Carga del motor" class="mono" max="999" min="0" name="medidores[4][orden]" type="number" value="5"/>
+<span><b>Carga</b> <span class="muted" style="font-size:.85rem">Carga del motor · %</span></span>
+<span aria-label="Cómo se ve Carga del motor" class="tipos" role="radiogroup">
+<label><input name="medidores[4][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[4][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[4][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input checked="" name="medidores[4][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[4][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[4][visible]" type="hidden" value="0"/><input checked="" name="medidores[4][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Carga del motor</span></label>
+</div>
+<div class="fila">
+<input name="medidores[5][pid]" type="hidden" value="11"/>
+<input aria-label="Orden de Acelerador" class="mono" max="999" min="0" name="medidores[5][orden]" type="number" value="6"/>
+<span><b>Acelerador</b> <span class="muted" style="font-size:.85rem">Acelerador · %</span></span>
+<span aria-label="Cómo se ve Acelerador" class="tipos" role="radiogroup">
+<label><input name="medidores[5][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[5][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[5][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input checked="" name="medidores[5][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[5][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[5][visible]" type="hidden" value="0"/><input checked="" name="medidores[5][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Acelerador</span></label>
+</div>
+<div class="fila">
+<input name="medidores[6][pid]" type="hidden" value="2F"/>
+<input aria-label="Orden de Nivel de combustible" class="mono" max="999" min="0" name="medidores[6][orden]" type="number" value="7"/>
+<span><b>Combustible</b> <span class="muted" style="font-size:.85rem">Nivel de combustible · %</span></span>
+<span aria-label="Cómo se ve Nivel de combustible" class="tipos" role="radiogroup">
+<label><input name="medidores[6][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input checked="" name="medidores[6][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[6][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[6][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[6][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[6][visible]" type="hidden" value="0"/><input checked="" name="medidores[6][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Nivel de combustible</span></label>
+</div>
+<div class="fila">
+<input name="medidores[7][pid]" type="hidden" value="5C"/>
+<input aria-label="Orden de Temperatura del aceite" class="mono" max="999" min="0" name="medidores[7][orden]" type="number" value="8"/>
+<span><b>Temp. aceite</b> <span class="muted" style="font-size:.85rem">Temperatura del aceite · °C</span></span>
+<span aria-label="Cómo se ve Temperatura del aceite" class="tipos" role="radiogroup">
+<label><input name="medidores[7][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input checked="" name="medidores[7][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[7][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[7][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[7][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[7][visible]" type="hidden" value="0"/><input checked="" name="medidores[7][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Temperatura del aceite</span></label>
+</div>
+<div class="fila">
+<input name="medidores[8][pid]" type="hidden" value="0F"/>
+<input aria-label="Orden de Temperatura del aire de admisión" class="mono" max="999" min="0" name="medidores[8][orden]" type="number" value="9"/>
+<span><b>Temp. admisión</b> <span class="muted" style="font-size:.85rem">Temperatura del aire de admisión · °C</span></span>
+<span aria-label="Cómo se ve Temperatura del aire de admisión" class="tipos" role="radiogroup">
+<label><input name="medidores[8][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[8][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[8][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[8][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input checked="" name="medidores[8][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[8][visible]" type="hidden" value="0"/><input checked="" name="medidores[8][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Temperatura del aire de admisión</span></label>
+</div>
+<div class="fila">
+<input name="medidores[9][pid]" type="hidden" value="0B"/>
+<input aria-label="Orden de Presión del múltiple (MAP)" class="mono" max="999" min="0" name="medidores[9][orden]" type="number" value="10"/>
+<span><b>MAP</b> <span class="muted" style="font-size:.85rem">Presión del múltiple (MAP) · kPa</span></span>
+<span aria-label="Cómo se ve Presión del múltiple (MAP)" class="tipos" role="radiogroup">
+<label><input name="medidores[9][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[9][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input checked="" name="medidores[9][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[9][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[9][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[9][visible]" type="hidden" value="0"/><input checked="" name="medidores[9][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Presión del múltiple (MAP)</span></label>
+</div>
+<div class="fila">
+<input name="medidores[10][pid]" type="hidden" value="10"/>
+<input aria-label="Orden de Flujo de aire (MAF)" class="mono" max="999" min="0" name="medidores[10][orden]" type="number" value="11"/>
+<span><b>MAF</b> <span class="muted" style="font-size:.85rem">Flujo de aire (MAF) · g/s</span></span>
+<span aria-label="Cómo se ve Flujo de aire (MAF)" class="tipos" role="radiogroup">
+<label><input name="medidores[10][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[10][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input checked="" name="medidores[10][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[10][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[10][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[10][visible]" type="hidden" value="0"/><input checked="" name="medidores[10][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Flujo de aire (MAF)</span></label>
+</div>
+<div class="fila">
+<input name="medidores[11][pid]" type="hidden" value="06"/>
+<input aria-label="Orden de Corrección de mezcla corto plazo" class="mono" max="999" min="0" name="medidores[11][orden]" type="number" value="12"/>
+<span><b>Mezcla corto</b> <span class="muted" style="font-size:.85rem">Corrección de mezcla corto plazo · %</span></span>
+<span aria-label="Cómo se ve Corrección de mezcla corto plazo" class="tipos" role="radiogroup">
+<label><input name="medidores[11][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[11][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input checked="" name="medidores[11][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[11][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[11][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[11][visible]" type="hidden" value="0"/><input checked="" name="medidores[11][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Corrección de mezcla corto plazo</span></label>
+</div>
+<div class="fila">
+<input name="medidores[12][pid]" type="hidden" value="07"/>
+<input aria-label="Orden de Corrección de mezcla largo plazo" class="mono" max="999" min="0" name="medidores[12][orden]" type="number" value="13"/>
+<span><b>Mezcla largo</b> <span class="muted" style="font-size:.85rem">Corrección de mezcla largo plazo · %</span></span>
+<span aria-label="Cómo se ve Corrección de mezcla largo plazo" class="tipos" role="radiogroup">
+<label><input name="medidores[12][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[12][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input checked="" name="medidores[12][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[12][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[12][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[12][visible]" type="hidden" value="0"/><input checked="" name="medidores[12][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Corrección de mezcla largo plazo</span></label>
+</div>
+<div class="fila">
+<input name="medidores[13][pid]" type="hidden" value="0E"/>
+<input aria-label="Orden de Avance de encendido" class="mono" max="999" min="0" name="medidores[13][orden]" type="number" value="14"/>
+<span><b>Avance</b> <span class="muted" style="font-size:.85rem">Avance de encendido · °</span></span>
+<span aria-label="Cómo se ve Avance de encendido" class="tipos" role="radiogroup">
+<label><input name="medidores[13][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[13][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[13][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[13][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input checked="" name="medidores[13][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[13][visible]" type="hidden" value="0"/><input checked="" name="medidores[13][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Avance de encendido</span></label>
+</div>
+<div class="fila">
+<input name="medidores[14][pid]" type="hidden" value="46"/>
+<input aria-label="Orden de Temperatura ambiente" class="mono" max="999" min="0" name="medidores[14][orden]" type="number" value="15"/>
+<span><b>Temp. exterior</b> <span class="muted" style="font-size:.85rem">Temperatura ambiente · °C</span></span>
+<span aria-label="Cómo se ve Temperatura ambiente" class="tipos" role="radiogroup">
+<label><input name="medidores[14][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[14][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[14][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[14][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input checked="" name="medidores[14][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[14][visible]" type="hidden" value="0"/><input checked="" name="medidores[14][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Temperatura ambiente</span></label>
+</div>
+<div class="fila">
+<input name="medidores[15][pid]" type="hidden" value="5E"/>
+<input aria-label="Orden de Consumo instantáneo" class="mono" max="999" min="0" name="medidores[15][orden]" type="number" value="16"/>
+<span><b>Consumo</b> <span class="muted" style="font-size:.85rem">Consumo instantáneo · L/h</span></span>
+<span aria-label="Cómo se ve Consumo instantáneo" class="tipos" role="radiogroup">
+<label><input name="medidores[15][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[15][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input checked="" name="medidores[15][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[15][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input name="medidores[15][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[15][visible]" type="hidden" value="0"/><input checked="" name="medidores[15][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Consumo instantáneo</span></label>
+</div>
+<div class="fila">
+<input name="medidores[16][pid]" type="hidden" value="1F"/>
+<input aria-label="Orden de Tiempo desde el arranque" class="mono" max="999" min="0" name="medidores[16][orden]" type="number" value="17"/>
+<span><b>Motor en marcha</b> <span class="muted" style="font-size:.85rem">Tiempo desde el arranque · s</span></span>
+<span aria-label="Cómo se ve Tiempo desde el arranque" class="tipos" role="radiogroup">
+<label><input name="medidores[16][tipo]" type="radio" value="reloj"/><span>Reloj</span></label>
+<label><input name="medidores[16][tipo]" type="radio" value="barra"/><span>Barra</span></label>
+<label><input name="medidores[16][tipo]" type="radio" value="grafico"/><span>Gráfico</span></label>
+<label><input name="medidores[16][tipo]" type="radio" value="porcentaje"/><span>Porcentaje</span></label>
+<label><input checked="" name="medidores[16][tipo]" type="radio" value="numero"/><span>Número</span></label>
+</span>
+<label class="ver"><input name="medidores[16][visible]" type="hidden" value="0"/><input checked="" name="medidores[16][visible]" type="checkbox" value="1"/><span class="sr">Mostrar Tiempo desde el arranque</span></label>
+</div>
+</div>
+<div style="margin-top:16px"><button class="btn">Guardar para todos los autos</button></div>
+</form>
+<section class="block"><h2>Así se ven</h2>
+<div class="vivo-grid apagado">
+<div class="vivo-dato tipo-reloj apagado" title="RPM">
+<span class="label">RPM</span>
+<svg aria-hidden="true" class="reloj" focusable="false" viewbox="0 0 100 86">
+<path class="pista" d="M 21.72 78.28 A 40 40 0 1 1 78.28 78.28"></path>
+<line class="aguja" x1="50" x2="28.08" y1="50" y2="71.92"></line>
+<circle class="eje" cx="50" cy="50" r="3"></circle>
+</svg>
+<b class="mono centro">0<small>rpm</small></b>
+</div>
+<div class="vivo-dato tipo-reloj apagado" title="Velocidad">
+<span class="label">Velocidad</span>
+<svg aria-hidden="true" class="reloj" focusable="false" viewbox="0 0 100 86">
+<path class="pista" d="M 21.72 78.28 A 40 40 0 1 1 78.28 78.28"></path>
+<line class="aguja" x1="50" x2="28.08" y1="50" y2="71.92"></line>
+<circle class="eje" cx="50" cy="50" r="3"></circle>
+</svg>
+<b class="mono centro">0<small>km/h</small></b>
+</div>
+<div class="vivo-dato tipo-barra apagado" title="Temperatura del motor">
+<span class="label">Temp. motor</span>
+<b class="mono">0<small>°C</small></b>
+<span class="vivo-barra gruesa"><i style="width:0%"></i></span>
+<span class="rango mono"><span>40</span><span>130</span></span>
+</div>
+<div class="vivo-dato tipo-numero apagado" title="Tensión de batería">
+<span class="label">Batería</span>
+<b class="mono grande">0,0<small>V</small></b>
+</div>
+<div class="vivo-dato tipo-porcentaje apagado" title="Carga del motor">
+<span class="label">Carga</span>
+<svg aria-hidden="true" class="anillo" focusable="false" viewbox="0 0 100 100">
+<circle class="pista" cx="50" cy="50" r="36"></circle>
+<circle class="lleno" cx="50" cy="50" r="36" stroke-dasharray="0 226.19" transform="rotate(-90 50 50)"></circle>
+<text text-anchor="middle" x="50" y="57">0%</text>
+</svg>
+<b class="mono centro chico">0<small>%</small></b>
+</div>
+<div class="vivo-dato tipo-porcentaje apagado" title="Acelerador">
+<span class="label">Acelerador</span>
+<svg aria-hidden="true" class="anillo" focusable="false" viewbox="0 0 100 100">
+<circle class="pista" cx="50" cy="50" r="36"></circle>
+<circle class="lleno" cx="50" cy="50" r="36" stroke-dasharray="0 226.19" transform="rotate(-90 50 50)"></circle>
+<text text-anchor="middle" x="50" y="57">0%</text>
+</svg>
+<b class="mono centro chico">0<small>%</small></b>
+</div>
+<div class="vivo-dato tipo-barra apagado" title="Nivel de combustible">
+<span class="label">Combustible</span>
+<b class="mono">0<small>%</small></b>
+<span class="vivo-barra gruesa"><i style="width:0%"></i></span>
+<span class="rango mono"><span>0</span><span>100</span></span>
+</div>
+<div class="vivo-dato tipo-barra apagado" title="Temperatura del aceite">
+<span class="label">Temp. aceite</span>
+<b class="mono">0<small>°C</small></b>
+<span class="vivo-barra gruesa"><i style="width:0%"></i></span>
+<span class="rango mono"><span>40</span><span>150</span></span>
+</div>
+<div class="vivo-dato tipo-numero apagado" title="Temperatura del aire de admisión">
+<span class="label">Temp. admisión</span>
+<b class="mono grande">0<small>°C</small></b>
+</div>
+<div class="vivo-dato tipo-grafico apagado" title="Presión del múltiple (MAP)">
+<span class="label">MAP</span>
+<b class="mono">0<small>kPa</small></b>
+<span class="spark-vacio"></span> </div>
+<div class="vivo-dato tipo-grafico apagado" title="Flujo de aire (MAF)">
+<span class="label">MAF</span>
+<b class="mono">0,0<small>g/s</small></b>
+<span class="spark-vacio"></span> </div>
+<div class="vivo-dato tipo-grafico apagado" title="Corrección de mezcla corto plazo">
+<span class="label">Mezcla corto</span>
+<b class="mono">0,0<small>%</small></b>
+<span class="spark-vacio"></span> </div>
+<div class="vivo-dato tipo-grafico apagado" title="Corrección de mezcla largo plazo">
+<span class="label">Mezcla largo</span>
+<b class="mono">0,0<small>%</small></b>
+<span class="spark-vacio"></span> </div>
+<div class="vivo-dato tipo-numero apagado" title="Avance de encendido">
+<span class="label">Avance</span>
+<b class="mono grande">0,0<small>°</small></b>
+</div>
+<div class="vivo-dato tipo-numero apagado" title="Temperatura ambiente">
+<span class="label">Temp. exterior</span>
+<b class="mono grande">0<small>°C</small></b>
+</div>
+<div class="vivo-dato tipo-grafico apagado" title="Consumo instantáneo">
+<span class="label">Consumo</span>
+<b class="mono">0,0<small>L/h</small></b>
+<span class="spark-vacio"></span> </div>
+<div class="vivo-dato tipo-numero apagado" title="Tiempo desde el arranque">
+<span class="label">Motor en marcha</span>
+<b class="mono grande">0<small>s</small></b>
+</div>
+</div>
+<p class="muted" style="margin-top:10px;font-size:.85rem">Sin conexión: los medidores quedan en 0 hasta que el auto se conecte. <a href="index.html">Editar cómo se ve cada medidor</a></p>
+</section>
+</div>
+</main>
+<div id="demo-aviso" style="position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:99999;background:#111418;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;white-space:nowrap">
+<span>Demo con datos ficticios</span><a href="#" id="demo-inicio" style="color:#FFB703;text-decoration:none">Volver al inicio</a></div>
+<script>
+(function(){
+  var root=document.currentScript?null:null;
+  var depth=location.pathname.replace(/\/[^\/]*$/,'').split('/');
+  // El inicio de la demo es la carpeta que contiene "plataforma/" y "taller-andes/".
+  var p=location.pathname, i=Math.max(p.indexOf('/plataforma/'),p.indexOf('/taller-andes/'));
+  document.getElementById('demo-inicio').href=(i>=0?p.slice(0,i):'')+'/index.html';
+  function aviso(){var d=document.getElementById('demo-aviso');var s=d.firstChild;var t=s.textContent;s.textContent='En la demo no se guardan cambios';d.style.background='#9A3412';setTimeout(function(){s.textContent=t;d.style.background='#111418'},2200);}
+  document.addEventListener('submit',function(e){e.preventDefault();e.stopPropagation();aviso();},true);
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo-off]');if(a){e.preventDefault();aviso();}},true);
+})();
+</script>
+</body>
+</html>

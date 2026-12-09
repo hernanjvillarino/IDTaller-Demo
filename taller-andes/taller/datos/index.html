@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>Datos del taller · Taller Andes</title>
+<meta content="noindex" name="robots"/>
+<meta content="#16191D" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="style" href="../../build/assets/portal-Dr4NouLd.css" rel="preload"/><link as="script" href="../../build/assets/portal-BoJL7Mti.js" rel="modulepreload"/><link href="../../build/assets/portal-Dr4NouLd.css" rel="stylesheet"/><script src="../../build/assets/portal-BoJL7Mti.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../index.html"><span aria-hidden="true" class="mark"></span>TALLER <b>ANDES</b> <small>TALLER</small></a>
+<div class="top-actions">
+<a class="link" href="../en-vivo/index.html">En vivo </a>
+<a class="link" href="../clientes/index.html">Clientes</a> <a class="link" href="../turnos/index.html">Turnos</a><a class="link" href="../agenda/index.html">Agenda</a> <a class="link" href="../repuestos/index.html">Stock</a> <a class="link" href="../comprobantes/index.html">Comprobantes</a> <a class="link" href="index.html" title="Datos del taller">Datos</a><a class="link" href="../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
+<form action="#" class="inline" method="POST"><button class="btn sm ghost" style="color:var(--bar-fg)">Salir</button></form>
+</div>
+</div>
+</header>
+<main>
+<div class="wrap" style="padding-block:28px 64px;max-width:920px">
+<div class="label">Configuración</div>
+<h1 style="margin-top:6px">Datos del taller</h1>
+<p class="muted" style="margin-top:8px">Lo que cargues acá se ve en el sitio, en Mi Auto, en el panel y en la app. Lo que dejes vacío aparece como "a confirmar".</p>
+<form action="#" class="form-grid box" enctype="multipart/form-data" method="POST" novalidate="" style="margin-top:18px">
+  <h3 class="full">Marca</h3>
+<div class="field"><label for="nombre">Nombre del taller</label><input id="nombre" maxlength="60" name="nombre" required="" value="Taller Andes"/>
+<span class="hint">La última palabra va resaltada en el logo de texto.</span></div>
+<div class="field"><label for="rubro">Rubro</label><input id="rubro" maxlength="60" name="rubro" placeholder="Taller Mecánico" value="Taller Mecánico"/></div>
+<div class="field"><span class="label">Color de la marca</span><p style="margin-top:6px">Se elige en <a href="../sitio/index.html">Sitio web → Colores</a> y se aplica al publicar.</p></div>
+<div class="field"><label for="logo">Logo (PNG, JPG o WEBP, hasta 1 MB)</label><input accept="image/png,image/jpeg,image/webp" id="logo" name="logo" type="file"/>
+</div>
+<div class="field full"><label for="descripcion">Descripción para Google y redes</label><textarea id="descripcion" maxlength="300" name="descripcion" style="min-height:60px">Taller mecánico de ejemplo para la demo de IDTaller. Mecánica general, service, frenos, tren delantero, diagnóstico computarizado y pre-VTV.</textarea></div>
+<h3 class="full" style="margin-top:8px">Contacto y ubicación</h3>
+<div class="field"><label for="localidad">Localidad</label><input id="localidad" name="localidad" placeholder="Pilar" value="Villa Ficticia"/></div>
+<div class="field"><label for="provincia">Provincia</label><input id="provincia" name="provincia" placeholder="Buenos Aires" value="Buenos Aires"/></div>
+<div class="field full"><label for="direccion">Dirección</label><input id="direccion" name="direccion" value="Av. Siempre Viva 1234, Villa Ficticia"/></div>
+<div class="field"><label for="whatsapp">WhatsApp</label><input class="mono" id="whatsapp" inputmode="numeric" name="whatsapp" placeholder="5491123456789" value="5491155550100"/>
+<span class="hint">Con 549 y el código de área, sin espacios ni "+".</span></div>
+<div class="field"><label for="telefono">Teléfono</label><input id="telefono" inputmode="tel" name="telefono" value="11 5555-0100"/></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" value="contacto@example.com"/></div>
+<div class="field"><label for="instagram">Instagram</label><input id="instagram" name="instagram" placeholder="@usuario" value=""/></div>
+<div class="field full"><label for="maps_url">Link de Google Maps</label><input id="maps_url" name="maps_url" type="url" value=""/></div>
+<div class="field"><label for="horarios_texto">Horarios (uno por línea)</label><textarea id="horarios_texto" name="horarios_texto" placeholder="Lunes a viernes de 8 a 18 h
+Sábados de 8 a 13 h">Lunes a viernes de 8 a 18 h
+Sábados de 8 a 13 h</textarea></div>
+<div class="field"><label for="pagos">Formas de pago</label><textarea id="pagos" maxlength="150" name="pagos" placeholder="Efectivo, transferencia y Mercado Pago">Efectivo, transferencia y Mercado Pago</textarea></div>
+<h3 class="full" style="margin-top:8px">Turnos</h3>
+<div class="field"><label for="turnos_por_franja">Turnos por mañana o tarde</label><input id="turnos_por_franja" max="50" min="1" name="turnos_por_franja" placeholder="6" type="number" value=""/></div>
+<div class="field"><label for="turnos_dias_adelante">Días para adelante que se pueden pedir</label><input id="turnos_dias_adelante" max="90" min="3" name="turnos_dias_adelante" placeholder="21" type="number" value=""/></div>
+<h3 class="full" style="margin-top:8px">Servicios</h3>
+<p class="full muted" style="margin-top:-6px">Se muestran en el sitio y en el pedido de turno. Para sacar uno, borrale el nombre.</p>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s0t">Nombre</label><input id="s0t" maxlength="60" name="servicios[0][titulo]" value="Mecánica general"/></div>
+<div class="field"><label for="s0i">Ícono</label><select id="s0i" name="servicios[0][icono]"><option selected="">motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s0v">Cada cuánto</label><input id="s0v" maxlength="60" name="servicios[0][intervalo]" value="Según diagnóstico"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s0x">Descripción</label><input id="s0x" maxlength="200" name="servicios[0][texto]" value="Motor, juntas, bombas, pérdidas de aceite o agua y todo lo que hace que el auto ande."/></div>
+<label class="check"><input name="servicios[0][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s1t">Nombre</label><input id="s1t" maxlength="60" name="servicios[1][titulo]" value="Service y aceite"/></div>
+<div class="field"><label for="s1i">Ícono</label><select id="s1i" name="servicios[1][icono]"><option>motor</option><option selected="">aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s1v">Cada cuánto</label><input id="s1v" maxlength="60" name="servicios[1][intervalo]" value="Cada 10.000 km o 12 meses"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s1x">Descripción</label><input id="s1x" maxlength="200" name="servicios[1][texto]" value="Cambio de aceite y filtros de aceite, aire, combustible y habitáculo. Control de 20 puntos."/></div>
+<label class="check"><input checked="" name="servicios[1][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s2t">Nombre</label><input id="s2t" maxlength="60" name="servicios[2][titulo]" value="Frenos"/></div>
+<div class="field"><label for="s2i">Ícono</label><select id="s2i" name="servicios[2][icono]"><option>motor</option><option>aceite</option><option selected="">freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s2v">Cada cuánto</label><input id="s2v" maxlength="60" name="servicios[2][intervalo]" value="Pastillas cada 30–40.000 km"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s2x">Descripción</label><input id="s2x" maxlength="200" name="servicios[2][texto]" value="Pastillas, discos, cintas, campanas y purgado. ABS con escáner."/></div>
+<label class="check"><input name="servicios[2][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s3t">Nombre</label><input id="s3t" maxlength="60" name="servicios[3][titulo]" value="Tren delantero y suspensión"/></div>
+<div class="field"><label for="s3i">Ícono</label><select id="s3i" name="servicios[3][icono]"><option>motor</option><option>aceite</option><option>freno</option><option selected="">tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s3v">Cada cuánto</label><input id="s3v" maxlength="60" name="servicios[3][intervalo]" value="Alineación cada 10.000 km"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s3x">Descripción</label><input id="s3x" maxlength="200" name="servicios[3][texto]" value="Amortiguadores, bujes, rótulas, extremos, alineación y balanceo."/></div>
+<label class="check"><input name="servicios[3][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s4t">Nombre</label><input id="s4t" maxlength="60" name="servicios[4][titulo]" value="Distribución"/></div>
+<div class="field"><label for="s4i">Ícono</label><select id="s4i" name="servicios[4][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option selected="">dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s4v">Cada cuánto</label><input id="s4v" maxlength="60" name="servicios[4][intervalo]" value="Cada 50–60.000 km"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s4x">Descripción</label><input id="s4x" maxlength="200" name="servicios[4][texto]" value="Kit de correa, tensor y bomba de agua. Si se corta, el motor se daña."/></div>
+<label class="check"><input name="servicios[4][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s5t">Nombre</label><input id="s5t" maxlength="60" name="servicios[5][titulo]" value="Embrague y caja"/></div>
+<div class="field"><label for="s5i">Ícono</label><select id="s5i" name="servicios[5][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option selected="">embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s5v">Cada cuánto</label><input id="s5v" maxlength="60" name="servicios[5][intervalo]" value="Según uso, 80–120.000 km"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s5x">Descripción</label><input id="s5x" maxlength="200" name="servicios[5][texto]" value="Kit de embrague, volante bimasa, cables, bombas y aceite de caja."/></div>
+<label class="check"><input name="servicios[5][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s6t">Nombre</label><input id="s6t" maxlength="60" name="servicios[6][titulo]" value="Diagnóstico computarizado"/></div>
+<div class="field"><label for="s6i">Ícono</label><select id="s6i" name="servicios[6][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option selected="">scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s6v">Cada cuánto</label><input id="s6v" maxlength="60" name="servicios[6][intervalo]" value="Con cualquier luz en el tablero"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s6x">Descripción</label><input id="s6x" maxlength="200" name="servicios[6][texto]" value="Lectura de fallas con escáner OBD2, borrado de códigos y pruebas de sensores."/></div>
+<label class="check"><input name="servicios[6][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s7t">Nombre</label><input id="s7t" maxlength="60" name="servicios[7][titulo]" value="Electricidad y batería"/></div>
+<div class="field"><label for="s7i">Ícono</label><select id="s7i" name="servicios[7][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option selected="">elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s7v">Cada cuánto</label><input id="s7v" maxlength="60" name="servicios[7][intervalo]" value="Batería: control anual"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s7x">Descripción</label><input id="s7x" maxlength="200" name="servicios[7][texto]" value="Arranque, alternador, luces, test de batería y carga."/></div>
+<label class="check"><input name="servicios[7][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s8t">Nombre</label><input id="s8t" maxlength="60" name="servicios[8][titulo]" value="Refrigeración"/></div>
+<div class="field"><label for="s8i">Ícono</label><select id="s8i" name="servicios[8][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option selected="">agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s8v">Cada cuánto</label><input id="s8v" maxlength="60" name="servicios[8][intervalo]" value="Refrigerante cada 2 años"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s8x">Descripción</label><input id="s8x" maxlength="200" name="servicios[8][texto]" value="Radiador, termostato, electroventilador, mangueras y cambio de refrigerante."/></div>
+<label class="check"><input name="servicios[8][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s9t">Nombre</label><input id="s9t" maxlength="60" name="servicios[9][titulo]" value="Aire acondicionado"/></div>
+<div class="field"><label for="s9i">Ícono</label><select id="s9i" name="servicios[9][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option selected="">frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s9v">Cada cuánto</label><input id="s9v" maxlength="60" name="servicios[9][intervalo]" value="Revisión antes del verano"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s9x">Descripción</label><input id="s9x" maxlength="200" name="servicios[9][texto]" value="Carga de gas, detección de pérdidas, compresor y filtro de habitáculo."/></div>
+<label class="check"><input name="servicios[9][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s10t">Nombre</label><input id="s10t" maxlength="60" name="servicios[10][titulo]" value="Inyección electrónica"/></div>
+<div class="field"><label for="s10i">Ícono</label><select id="s10i" name="servicios[10][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option selected="">iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s10v">Cada cuánto</label><input id="s10v" maxlength="60" name="servicios[10][intervalo]" value="Bujías cada 30–40.000 km"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s10x">Descripción</label><input id="s10x" maxlength="200" name="servicios[10][texto]" value="Limpieza de inyectores y cuerpo de mariposa, bujías y bobinas."/></div>
+<label class="check"><input name="servicios[10][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s11t">Nombre</label><input id="s11t" maxlength="60" name="servicios[11][titulo]" value="Pre-VTV"/></div>
+<div class="field"><label for="s11i">Ícono</label><select id="s11i" name="servicios[11][icono]"><option>motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option selected="">vtv</option></select></div>
+<div class="field"><label for="s11v">Cada cuánto</label><input id="s11v" maxlength="60" name="servicios[11][intervalo]" value="Antes de cada verificación"/></div>
+<div class="field" style="grid-column:1/-1"><label for="s11x">Descripción</label><input id="s11x" maxlength="200" name="servicios[11][texto]" value="Revisamos lo que controla la VTV de Provincia antes de que vayas: luces, frenos, tren delantero y gases."/></div>
+<label class="check"><input name="servicios[11][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s12t">Nombre</label><input id="s12t" maxlength="60" name="servicios[12][titulo]" placeholder="Servicio nuevo" value=""/></div>
+<div class="field"><label for="s12i">Ícono</label><select id="s12i" name="servicios[12][icono]"><option selected="">motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s12v">Cada cuánto</label><input id="s12v" maxlength="60" name="servicios[12][intervalo]" value=""/></div>
+<div class="field" style="grid-column:1/-1"><label for="s12x">Descripción</label><input id="s12x" maxlength="200" name="servicios[12][texto]" value=""/></div>
+<label class="check"><input name="servicios[12][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s13t">Nombre</label><input id="s13t" maxlength="60" name="servicios[13][titulo]" placeholder="Servicio nuevo" value=""/></div>
+<div class="field"><label for="s13i">Ícono</label><select id="s13i" name="servicios[13][icono]"><option selected="">motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s13v">Cada cuánto</label><input id="s13v" maxlength="60" name="servicios[13][intervalo]" value=""/></div>
+<div class="field" style="grid-column:1/-1"><label for="s13x">Descripción</label><input id="s13x" maxlength="200" name="servicios[13][texto]" value=""/></div>
+<label class="check"><input name="servicios[13][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<fieldset class="full servicio" style="border:1px solid var(--line);border-radius:var(--r);padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px">
+<div class="field"><label for="s14t">Nombre</label><input id="s14t" maxlength="60" name="servicios[14][titulo]" placeholder="Servicio nuevo" value=""/></div>
+<div class="field"><label for="s14i">Ícono</label><select id="s14i" name="servicios[14][icono]"><option selected="">motor</option><option>aceite</option><option>freno</option><option>tren</option><option>dist</option><option>embrague</option><option>scan</option><option>elec</option><option>frio</option><option>agua</option><option>iny</option><option>vtv</option></select></div>
+<div class="field"><label for="s14v">Cada cuánto</label><input id="s14v" maxlength="60" name="servicios[14][intervalo]" value=""/></div>
+<div class="field" style="grid-column:1/-1"><label for="s14x">Descripción</label><input id="s14x" maxlength="200" name="servicios[14][texto]" value=""/></div>
+<label class="check"><input name="servicios[14][destacado]" type="checkbox" value="1"/> Destacado</label>
+</fieldset>
+<div class="full"><button class="btn">Guardar datos</button></div>
+</form>
+</div>
+</main>
+<div id="demo-aviso" style="position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:99999;background:#111418;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;white-space:nowrap">
+<span>Demo con datos ficticios</span><a href="#" id="demo-inicio" style="color:#FFB703;text-decoration:none">Volver al inicio</a></div>
+<script>
+(function(){
+  var root=document.currentScript?null:null;
+  var depth=location.pathname.replace(/\/[^\/]*$/,'').split('/');
+  // El inicio de la demo es la carpeta que contiene "plataforma/" y "taller-andes/".
+  var p=location.pathname, i=Math.max(p.indexOf('/plataforma/'),p.indexOf('/taller-andes/'));
+  document.getElementById('demo-inicio').href=(i>=0?p.slice(0,i):'')+'/index.html';
+  function aviso(){var d=document.getElementById('demo-aviso');var s=d.firstChild;var t=s.textContent;s.textContent='En la demo no se guardan cambios';d.style.background='#9A3412';setTimeout(function(){s.textContent=t;d.style.background='#111418'},2200);}
+  document.addEventListener('submit',function(e){e.preventDefault();e.stopPropagation();aviso();},true);
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo-off]');if(a){e.preventDefault();aviso();}},true);
+})();
+</script>
+</body>
+</html>
