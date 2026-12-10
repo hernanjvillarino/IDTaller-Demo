@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>Turnos pedidos · Taller Andes</title>
+<meta content="noindex" name="robots"/>
+<meta content="#16191D" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="../../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="style" href="../../../build/assets/portal-CbUlLYn3.css" rel="preload"/><link as="script" href="../../../build/assets/portal-C7iQRZBg.js" rel="modulepreload"/><link href="../../../build/assets/portal-CbUlLYn3.css" rel="stylesheet"/><script src="../../../build/assets/portal-C7iQRZBg.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../index.html"><span aria-hidden="true" class="mark"></span>TALLER <b>ANDES</b> <small>TALLER</small></a>
+<div class="top-actions">
+<a class="link" href="../../en-vivo/index.html">En vivo </a>
+<a class="link" href="../../clientes/index.html">Clientes</a> <a class="link" href="../index.html" title="5 pedidos por responder">Turnos <span class="badge-vivo pend">5</span></a><a class="link" href="../../agenda/index.html">Agenda</a> <a class="link" href="../../repuestos/index.html">Stock</a> <a class="link" href="../../comprobantes/index.html">Comprobantes</a> <a class="link" href="../../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
+<form action="#" class="inline" method="POST"><button class="btn sm ghost" style="color:var(--bar-fg)">Salir</button></form>
+</div>
+</div>
+</header>
+<main>
+<div class="wrap ancho pl">
+<form class="pl" method="GET" role="search" style="padding:0">
+<div class="pl-cab">
+<h1>Turnos pedidos</h1>
+<span class="label">5 por responder</span>
+<div class="esp"></div>
+<div class="pl-buscar"><input aria-label="Buscar por cliente, teléfono, patente, marca o modelo" class="in" maxlength="80" name="q" placeholder="Cliente, patente, marca o modelo" value=""/><button class="btn sm">Buscar</button></div>
+<a class="btn sm ghost" href="../../agenda/index.html">Ver agenda</a>
+</div>
+<div class="filtros">
+<span class="label">Filtrar</span>
+<div class="chips">
+<a class="chip" href="../index.html">Todos <b>5</b></a>
+<a class="chip on" href="index.html">Desde la app <b>3</b></a>
+<a class="chip" href="../origen-sitio/index.html">Desde el sitio <b>2</b></a>
+</div>
+<input name="origen" type="hidden" value="app"/> <select aria-label="Servicio" class="in" data-autoenviar="" name="servicio"><option value="">Servicio: todos</option><option value="Diagnóstico">Diagnóstico</option><option value="Frenos">Frenos</option><option value="Service y aceite">Service y aceite</option></select>
+<a href="../index.html" style="font-size:.85rem">Limpiar filtros</a> <div class="esp"></div>
+<span class="label">Ordenar</span>
+<select aria-label="Ordenar por" class="in" data-autoenviar="" name="orden">
+<option selected="" value="fecha">Fecha del turno (próximo)</option>
+<option value="pedido">Pedido más reciente</option>
+</select>
+</div>
+</form>
+<div class="tabla-caja">
+<table class="tabla">
+<thead><tr><th scope="col">Turno</th><th scope="col">Patente</th><th scope="col">Cliente · auto</th><th scope="col">Servicio</th><th scope="col">Origen</th><th scope="col">Acciones</th></tr></thead>
+<tbody>
+<tr>
+<th scope="row"><b><time datetime="2026-12-10">jue. 10/12</time></b><span class="sub">09:00 h · pedido hace 13 segundos</span></th>
+<td><a class="chapa" href="../../vehiculos/AD789EF/index.html">AD 789 EF</a></td>
+<td>Sofía Ramírez<span class="sub">Toyota Etios 2019</span></td>
+<td>Service y aceite</td>
+<td><span class="tag">App</span></td>
+<td><div class="acciones">
+<form action="#" method="POST">  <input name="estado" type="hidden" value="confirmado"/><input aria-label="Hora del turno de AD 789 EF" class="in" name="hora" required="" type="time" value="09:00"/>
+<button class="btn sm">Confirmar</button></form>
+<a class="btn sm ghost" href="https://wa.me/5491155550111?text=Hola%20Sof%C3%ADa%2C%20te%20escribimos%20de%20Taller%20Andes%20por%20tu%20turno%20del%20jueves%2010%20de%20diciembre." rel="noopener" target="_blank">WhatsApp</a>
+<form action="#" data-confirmar="¿Rechazar el turno de AD 789 EF? Al cliente le figura como cancelado." method="POST"> <input name="estado" type="hidden" value="cancelado"/><button class="btn sm ghost">Rechazar</button></form>
+</div></td>
+</tr>
+<tr>
+<th scope="row"><b><time datetime="2026-12-11">vie. 11/12</time></b><span class="sub">Mañana · pedido hace 14 segundos</span></th>
+<td><a class="chapa" href="../../vehiculos/AB123CD/index.html">AB 123 CD</a></td>
+<td>Martín Gómez<span class="sub">Volkswagen Gol Trend 2017</span></td>
+<td>Frenos<span class="sub">Cambio de pastillas</span></td>
+<td><span class="tag">App</span></td>
+<td><div class="acciones">
+<form action="#" method="POST">  <input name="estado" type="hidden" value="confirmado"/><input aria-label="Hora del turno de AB 123 CD" class="in" name="hora" required="" type="time" value=""/>
+<button class="btn sm">Confirmar</button></form>
+<a class="btn sm ghost" href="https://wa.me/5491155550101?text=Hola%20Mart%C3%ADn%2C%20te%20escribimos%20de%20Taller%20Andes%20por%20tu%20turno%20del%20viernes%2011%20de%20diciembre." rel="noopener" target="_blank">WhatsApp</a>
+<form action="#" data-confirmar="¿Rechazar el turno de AB 123 CD? Al cliente le figura como cancelado." method="POST"> <input name="estado" type="hidden" value="cancelado"/><button class="btn sm ghost">Rechazar</button></form>
+</div></td>
+</tr>
+<tr>
+<th scope="row"><b><time datetime="2026-12-15">mar. 15/12</time></b><span class="sub">14:30 h · pedido hace 12 segundos</span></th>
+<td><a class="chapa" href="../../vehiculos/AG987KL/index.html">AG 987 KL</a></td>
+<td>Carlos Medina<span class="sub">Renault Kangoo 2016</span></td>
+<td>Diagnóstico</td>
+<td><span class="tag">App</span></td>
+<td><div class="acciones">
+<form action="#" method="POST">  <input name="estado" type="hidden" value="confirmado"/><input aria-label="Hora del turno de AG 987 KL" class="in" name="hora" required="" type="time" value="14:30"/>
+<button class="btn sm">Confirmar</button></form>
+<a class="btn sm ghost" href="https://wa.me/5491155550144?text=Hola%20Carlos%2C%20te%20escribimos%20de%20Taller%20Andes%20por%20tu%20turno%20del%20martes%2015%20de%20diciembre." rel="noopener" target="_blank">WhatsApp</a>
+<form action="#" data-confirmar="¿Rechazar el turno de AG 987 KL? Al cliente le figura como cancelado." method="POST"> <input name="estado" type="hidden" value="cancelado"/><button class="btn sm ghost">Rechazar</button></form>
+</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="aviso"><b>Al confirmar</b><span class="muted">el turno sale de esta lista y pasa a la Agenda, donde podés avisarle al cliente, marcarlo como realizado o cancelarlo.</span><span class="esp"></span><a href="../../agenda/index.html">Ver confirmados en la Agenda →</a></p>
+</div>
+</main>
+<div id="demo-aviso" style="position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:99999;background:#111418;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;white-space:nowrap">
+<span>Demo con datos ficticios</span><a href="#" id="demo-inicio" style="color:#FFB703;text-decoration:none">Volver al inicio</a></div>
+<script>
+(function(){
+  var root=document.currentScript?null:null;
+  var depth=location.pathname.replace(/\/[^\/]*$/,'').split('/');
+  // El inicio de la demo es la carpeta que contiene "plataforma/" y "taller-andes/".
+  var p=location.pathname, i=Math.max(p.indexOf('/plataforma/'),p.indexOf('/taller-andes/'));
+  document.getElementById('demo-inicio').href=(i>=0?p.slice(0,i):'')+'/index.html';
+  function aviso(){var d=document.getElementById('demo-aviso');var s=d.firstChild;var t=s.textContent;s.textContent='En la demo no se guardan cambios';d.style.background='#9A3412';setTimeout(function(){s.textContent=t;d.style.background='#111418'},2200);}
+  document.addEventListener('submit',function(e){e.preventDefault();e.stopPropagation();aviso();},true);
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo-off]');if(a){e.preventDefault();aviso();}},true);
+})();
+</script>
+</body>
+</html>

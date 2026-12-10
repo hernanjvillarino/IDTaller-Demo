@@ -11,7 +11,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <link href="../../favicon.svg" rel="icon" type="image/svg+xml"/>
-<link as="style" href="../../build/assets/portal-Bm-s2cJj.css" rel="preload"/><link as="script" href="../../build/assets/portal-BoJL7Mti.js" rel="modulepreload"/><link href="../../build/assets/portal-Bm-s2cJj.css" rel="stylesheet"/><script src="../../build/assets/portal-BoJL7Mti.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
+<link as="style" href="../../build/assets/portal-CbUlLYn3.css" rel="preload"/><link as="script" href="../../build/assets/portal-C7iQRZBg.js" rel="modulepreload"/><link href="../../build/assets/portal-CbUlLYn3.css" rel="stylesheet"/><script src="../../build/assets/portal-C7iQRZBg.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
 </head>
 <body>
 <header class="top">
@@ -19,192 +19,130 @@
 <a class="brand" href="../index.html"><span aria-hidden="true" class="mark"></span>TALLER <b>ANDES</b> <small>TALLER</small></a>
 <div class="top-actions">
 <a class="link" href="../en-vivo/index.html">En vivo </a>
-<a class="link" href="../clientes/index.html">Clientes</a> <a class="link" href="../turnos/index.html">Turnos</a><a class="link" href="index.html">Agenda</a> <a class="link" href="../repuestos/index.html">Stock</a> <a class="link" href="../comprobantes/index.html">Comprobantes</a> <a class="link" href="../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
+<a class="link" href="../clientes/index.html">Clientes</a> <a class="link" href="../turnos/index.html" title="5 pedidos por responder">Turnos <span class="badge-vivo pend">5</span></a><a class="link" href="index.html">Agenda</a> <a class="link" href="../repuestos/index.html">Stock</a> <a class="link" href="../comprobantes/index.html">Comprobantes</a> <a class="link" href="../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
 <form action="#" class="inline" method="POST"><button class="btn sm ghost" style="color:var(--bar-fg)">Salir</button></form>
 </div>
 </div>
 </header>
 <main>
-<div class="wrap" style="padding-block:28px 64px;display:flex;flex-direction:column;gap:24px">
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end">
-<div><h1>Agenda</h1>
-<p class="muted">Semana del <time datetime="2026-12-07">7 de diciembre</time>. Lo que bloqueás deja de aparecer para pedir turno en el sitio y en la app.</p></div>
-<div class="row-actions">
-<a class="btn sm ghost" href="semana-2026-11-30/index.html">← Semana anterior</a>
+<div class="wrap ancho pl">
+<form class="pl-cab" method="GET" role="search">
+<h1>Agenda</h1>
+<div class="acciones">
+<a aria-label="Semana anterior" class="btn sm ghost" href="semana-2026-11-30/index.html" title="Semana anterior">‹</a>
 <a class="btn sm ghost" href="index.html">Hoy</a>
-<a class="btn sm ghost" href="semana-2026-12-14/index.html">Semana siguiente →</a>
-<form class="row-actions" method="GET"><label class="label" for="semana">Ir a</label><input class="input-sm" id="semana" name="semana" type="date" value="2026-12-07"/><button class="btn sm">Ver</button></form>
+<a aria-label="Semana siguiente" class="btn sm ghost" href="semana-2026-12-14/index.html" title="Semana siguiente">›</a>
 </div>
+<b>7 – 12 de diciembre</b>
+<input aria-label="Ir a la semana del día" class="in" data-autoenviar="" name="semana" type="date" value="2026-12-07"/>
+<div class="esp"></div>
+<div class="pl-buscar"><input aria-label="Buscar en la agenda por patente, cliente, marca o modelo" class="in" maxlength="80" name="q" placeholder="Patente, cliente, marca" style="width:220px" value=""/><button class="btn sm">Buscar</button></div>
+<select aria-label="Qué turnos mostrar" class="in" data-autoenviar="" name="mostrar">
+<option selected="" value="todos">Confirmados y pedidos</option>
+<option value="confirmados">Solo confirmados</option>
+</select>
+</form>
+<div class="ag-cuerpo">
+<div class="ag" style="--dias:6">
+<section class="ag-dia pasado">
+<h2>Lun. 7</h2>
+<div class="ag-celda">
+<div class="ag-cab"><b>Mañana</b>
+<span class="label"> 6/6 libres </span></div>
 </div>
-<div class="agenda">
-<section class="agenda-dia pasado">
-<h2>Lunes <span>7/12</span></h2>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Mañana</b>
-<span class="label">
-                   6 de 6 libres
-                                  </span>
-</div>
-</div>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Tarde</b>
-<span class="label">
-                   6 de 6 libres
-                                  </span>
-</div>
-</div>
-</section>
-<section class="agenda-dia pasado">
-<h2>Martes <span>8/12</span></h2>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Mañana</b>
-<span class="label">
-                   6 de 6 libres
-                                  </span>
-</div>
-</div>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Tarde</b>
-<span class="label">
-                   6 de 6 libres
-                                  </span>
-</div>
+<div class="ag-celda">
+<div class="ag-cab"><b>Tarde</b>
+<span class="label"> 6/6 libres </span></div>
 </div>
 </section>
-<section class="agenda-dia hoy">
-<h2>Miércoles <span>9/12</span></h2>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Mañana</b>
-<span class="label">
-                   6 de 6 libres
-                                  </span>
+<section class="ag-dia pasado">
+<h2>Mar. 8</h2>
+<div class="ag-celda">
+<div class="ag-cab"><b>Mañana</b>
+<span class="label"> 6/6 libres </span></div>
 </div>
-<form action="#" method="POST"> <input name="fecha" type="hidden" value="2026-12-09"/><input name="franja" type="hidden" value="mañana"/>
+<div class="ag-celda">
+<div class="ag-cab"><b>Tarde</b>
+<span class="label"> 6/6 libres </span></div>
+</div>
+</section>
+<section class="ag-dia hoy">
+<h2>Mié. 9<span class="tag">Hoy</span></h2>
+<div class="ag-celda">
+<div class="ag-cab"><b>Mañana</b>
+<span class="label"> 6/6 libres </span></div>
+<form action="#" class="ag-pie" method="POST"> <input name="fecha" type="hidden" value="2026-12-09"/><input name="franja" type="hidden" value="mañana"/>
 <button class="btn sm ghost" title="Nadie va a poder pedir turno en este horario">Bloquear</button></form>
 </div>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Tarde</b>
-<span class="label">
-                   6 de 6 libres
-                                  </span>
-</div>
-<form action="#" method="POST"> <input name="fecha" type="hidden" value="2026-12-09"/><input name="franja" type="hidden" value="tarde"/>
+<div class="ag-celda">
+<div class="ag-cab"><b>Tarde</b>
+<span class="label"> 6/6 libres </span></div>
+<form action="#" class="ag-pie" method="POST"> <input name="fecha" type="hidden" value="2026-12-09"/><input name="franja" type="hidden" value="tarde"/>
 <button class="btn sm ghost" title="Nadie va a poder pedir turno en este horario">Bloquear</button></form>
 </div>
 </section>
-<section class="agenda-dia">
-<h2>Jueves <span>10/12</span></h2>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Mañana</b>
-<span class="label">
-                   5 de 6 libres
-                                  </span>
-</div>
-<div class="agenda-turno pedido">
-<span class="mono">09:00</span>
-<a href="../vehiculos/AD789EF/index.html">AD 789 EF</a> <small>Service y aceite · Pedido</small>
-</div>
-<form action="#" method="POST"> <input name="fecha" type="hidden" value="2026-12-10"/><input name="franja" type="hidden" value="mañana"/>
+<section class="ag-dia">
+<h2>Jue. 10</h2>
+<div class="ag-celda">
+<div class="ag-cab"><b>Mañana</b>
+<span class="label"> 5/6 libres </span></div>
+<a class="ag-t pedido" href="semana-2026-12-07/turno-3/index.html" title="09:00 · AD 789 EF · Sofía Ramírez · Service y aceite (pedido)">
+<span class="mono">09:00</span><span class="mono">AD789EF</span><span class="ag-serv">Service y aceite</span></a>
+<form action="#" class="ag-pie" method="POST"> <input name="fecha" type="hidden" value="2026-12-10"/><input name="franja" type="hidden" value="mañana"/>
 <button class="btn sm ghost" title="Nadie va a poder pedir turno en este horario">Bloquear</button></form>
 </div>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Tarde</b>
-<span class="label">
-                   5 de 6 libres
-                                  </span>
-</div>
-<div class="agenda-turno confirmado">
-<span class="mono">14:30</span>
-<a href="../vehiculos/AA258OP/index.html">AA 258 OP</a> <small>Pre-VTV · Confirmado</small>
-</div>
-<form action="#" method="POST"> <input name="fecha" type="hidden" value="2026-12-10"/><input name="franja" type="hidden" value="tarde"/>
+<div class="ag-celda">
+<div class="ag-cab"><b>Tarde</b>
+<span class="label"> 5/6 libres </span></div>
+<a class="ag-t confirmado" href="semana-2026-12-07/turno-8/index.html" title="14:30 · AA 258 OP · Jorge Acosta · Pre-VTV (confirmado)">
+<span class="mono">14:30</span><span class="mono">AA258OP</span><span class="ag-serv">Pre-VTV</span></a>
+<form action="#" class="ag-pie" method="POST"> <input name="fecha" type="hidden" value="2026-12-10"/><input name="franja" type="hidden" value="tarde"/>
 <button class="btn sm ghost" title="Nadie va a poder pedir turno en este horario">Bloquear</button></form>
 </div>
 </section>
-<section class="agenda-dia">
-<h2>Viernes <span>11/12</span></h2>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Mañana</b>
-<span class="label">
-                   5 de 6 libres
-                                  </span>
-</div>
-<div class="agenda-turno pedido">
-<span class="mono">--:--</span>
-<a href="../vehiculos/AB123CD/index.html">AB 123 CD</a> <small>Frenos · Pedido</small>
-</div>
-<form action="#" method="POST"> <input name="fecha" type="hidden" value="2026-12-11"/><input name="franja" type="hidden" value="mañana"/>
+<section class="ag-dia">
+<h2>Vie. 11</h2>
+<div class="ag-celda">
+<div class="ag-cab"><b>Mañana</b>
+<span class="label"> 5/6 libres </span></div>
+<a class="ag-t pedido" href="semana-2026-12-07/turno-1/index.html" title="Sin hora · AB 123 CD · Martín Gómez · Frenos (pedido)">
+<span class="mono">--:--</span><span class="mono">AB123CD</span><span class="ag-serv">Frenos</span></a>
+<form action="#" class="ag-pie" method="POST"> <input name="fecha" type="hidden" value="2026-12-11"/><input name="franja" type="hidden" value="mañana"/>
 <button class="btn sm ghost" title="Nadie va a poder pedir turno en este horario">Bloquear</button></form>
 </div>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Tarde</b>
-<span class="label">
-                   5 de 6 libres
-                                  </span>
-</div>
-<div class="agenda-turno confirmado">
-<span class="mono">14:30</span>
-<a href="../vehiculos/AE321GH/index.html">AE 321 GH</a> <small>Tren delantero · Confirmado</small>
-</div>
-<form action="#" method="POST"> <input name="fecha" type="hidden" value="2026-12-11"/><input name="franja" type="hidden" value="tarde"/>
+<div class="ag-celda">
+<div class="ag-cab"><b>Tarde</b>
+<span class="label"> 5/6 libres </span></div>
+<a class="ag-t confirmado" href="semana-2026-12-07/turno-4/index.html" title="14:30 · AE 321 GH · Diego Fernández · Tren delantero (confirmado)">
+<span class="mono">14:30</span><span class="mono">AE321GH</span><span class="ag-serv">Tren delantero</span></a>
+<form action="#" class="ag-pie" method="POST"> <input name="fecha" type="hidden" value="2026-12-11"/><input name="franja" type="hidden" value="tarde"/>
 <button class="btn sm ghost" title="Nadie va a poder pedir turno en este horario">Bloquear</button></form>
 </div>
 </section>
-<section class="agenda-dia">
-<h2>Sábado <span>12/12</span></h2>
-<div class="agenda-franja libre">
-<div class="agenda-cab">
-<b>Mañana</b>
-<span class="label">
-                   6 de 6 libres
-                                  </span>
-</div>
-<form action="#" method="POST"> <input name="fecha" type="hidden" value="2026-12-12"/><input name="franja" type="hidden" value="mañana"/>
+<section class="ag-dia">
+<h2>Sáb. 12</h2>
+<div class="ag-celda">
+<div class="ag-cab"><b>Mañana</b>
+<span class="label"> 6/6 libres </span></div>
+<form action="#" class="ag-pie" method="POST"> <input name="fecha" type="hidden" value="2026-12-12"/><input name="franja" type="hidden" value="mañana"/>
 <button class="btn sm ghost" title="Nadie va a poder pedir turno en este horario">Bloquear</button></form>
 </div>
-<div class="agenda-franja cerrada">
-<div class="agenda-cab">
-<b>Tarde</b>
-<span class="label">
-                   Cerrado
-                                  </span>
-</div>
-</div>
-</section>
-<section class="agenda-dia">
-<h2>Domingo <span>13/12</span></h2>
-<div class="agenda-franja cerrada">
-<div class="agenda-cab">
-<b>Mañana</b>
-<span class="label">
-                   Cerrado
-                                  </span>
-</div>
-</div>
-<div class="agenda-franja cerrada">
-<div class="agenda-cab">
-<b>Tarde</b>
-<span class="label">
-                   Cerrado
-                                  </span>
-</div>
+<div class="ag-celda cerrada">
+<div class="ag-cab"><b>Tarde</b>
+<span class="label"> Cerrado </span></div>
 </div>
 </section>
 </div>
-<p class="muted" style="font-size:.88rem">Los turnos que ya estaban pedidos en un horario bloqueado siguen en pie: confirmalos o cancelalos desde <a href="../turnos/index.html">Turnos</a>.</p>
-<div class="grid2">
-<form action="#" class="block" method="POST"> <h2>Bloquear varios días</h2>
-<p class="muted">Para vacaciones, trámites o días que tomás turnos en persona.</p>
+<aside aria-label="Turno elegido" class="ag-panel">
+<p class="muted" style="font-size:.9rem">Tocá un turno de la grilla para ver el cliente, avisarle por WhatsApp, cambiar la hora, marcarlo como realizado o cancelarlo.</p>
+<div class="ag-ref"><span><i class="confirmado"></i> Confirmado</span><span><i class="pedido"></i> Pedido sin confirmar</span><span><i class="rayado"></i> Cerrado o bloqueado</span></div>
+<p class="muted" style="font-size:.85rem">Los pedidos se confirman desde <a href="../turnos/index.html">Turnos</a> o desde acá.</p>
+</aside>
+</div>
+<details class="ag-bloqueos">
+<summary>Bloquear varios días y ver horarios bloqueados (1)</summary>
+<div class="grid2" style="margin-top:14px">
+<form action="#" class="block" method="POST"> <p class="muted">Para vacaciones, trámites o días que tomás turnos en persona. Lo que bloqueás deja de aparecer para pedir turno en el sitio y en la app; los turnos ya pedidos siguen en pie.</p>
 <div class="row-actions">
 <div class="field"><label for="bFecha">Desde</label><input id="bFecha" min="2026-12-09" name="fecha" required="" type="date" value=""/></div>
 <div class="field"><label for="bHasta">Hasta (opcional)</label><input id="bHasta" min="2026-12-09" name="hasta" type="date" value=""/></div>
@@ -217,13 +155,13 @@
 <div><button class="btn">Bloquear</button></div>
 </form>
 <div class="block">
-<h2>Horarios bloqueados</h2>
 <div class="list">
 <div><span><b><time datetime="2026-12-14">lun. 14 dic.</time></b> · Tarde<span class="muted"> · Turnos en persona</span></span>
 <form action="#" method="POST"> <button class="btn sm ghost">Liberar</button></form></div>
 </div>
 </div>
 </div>
+</details>
 </div>
 </main>
 <div id="demo-aviso" style="position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:99999;background:#111418;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;white-space:nowrap">

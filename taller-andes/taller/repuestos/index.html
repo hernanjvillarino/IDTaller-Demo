@@ -11,7 +11,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <link href="../../favicon.svg" rel="icon" type="image/svg+xml"/>
-<link as="style" href="../../build/assets/portal-Bm-s2cJj.css" rel="preload"/><link as="script" href="../../build/assets/portal-BoJL7Mti.js" rel="modulepreload"/><link href="../../build/assets/portal-Bm-s2cJj.css" rel="stylesheet"/><script src="../../build/assets/portal-BoJL7Mti.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
+<link as="style" href="../../build/assets/portal-CbUlLYn3.css" rel="preload"/><link as="script" href="../../build/assets/portal-C7iQRZBg.js" rel="modulepreload"/><link href="../../build/assets/portal-CbUlLYn3.css" rel="stylesheet"/><script src="../../build/assets/portal-C7iQRZBg.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
 </head>
 <body>
 <header class="top">
@@ -19,439 +19,520 @@
 <a class="brand" href="../index.html"><span aria-hidden="true" class="mark"></span>TALLER <b>ANDES</b> <small>TALLER</small></a>
 <div class="top-actions">
 <a class="link" href="../en-vivo/index.html">En vivo </a>
-<a class="link" href="../clientes/index.html">Clientes</a> <a class="link" href="../turnos/index.html">Turnos</a><a class="link" href="../agenda/index.html">Agenda</a> <a class="link" href="index.html">Stock</a> <a class="link" href="../comprobantes/index.html">Comprobantes</a> <a class="link" href="../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
+<a class="link" href="../clientes/index.html">Clientes</a> <a class="link" href="../turnos/index.html" title="5 pedidos por responder">Turnos <span class="badge-vivo pend">5</span></a><a class="link" href="../agenda/index.html">Agenda</a> <a class="link" href="index.html">Stock</a> <a class="link" href="../comprobantes/index.html">Comprobantes</a> <a class="link" href="../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
 <form action="#" class="inline" method="POST"><button class="btn sm ghost" style="color:var(--bar-fg)">Salir</button></form>
 </div>
 </div>
 </header>
 <main>
-<div class="wrap" style="padding-block:28px 64px;display:flex;flex-direction:column;gap:20px">
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end"><h1>Stock de repuestos</h1><a class="btn" href="create/index.html">Nuevo repuesto</a></div>
-<div class="kpis">
-<a class="kpi" href="index.html"><span class="label">Repuestos activos</span><b>69</b></a>
-<a class="kpi alerta" href="index.html"><span class="label">Para reponer</span><b>4</b></a>
-<div class="kpi"><span class="label">Valor del stock (costo)</span><b style="font-size:1.6rem">$ 8.067.500</b></div>
+<form class="wrap ancho pl" method="GET" role="search">
+<div class="pl-cab">
+<h1>Stock</h1>
+<a class="label" href="index.html">69 activos</a>
+<a class="label" href="index.html" style="color:var(--crit)">4 para reponer</a>
+<span class="label" title="Stock actual por precio de costo">Valor $ 8.067.500</span>
+<div class="esp"></div>
+<div class="pl-buscar"><input aria-label="Buscar por nombre, código, marca o auto" class="in" maxlength="80" name="q" placeholder="Nombre, código, marca o auto (ej. Gol)" value=""/><button class="btn sm">Buscar</button></div>
+<a class="btn sm" href="create/index.html">Nuevo repuesto</a>
 </div>
-<form class="form-grid" method="GET" role="search" style="grid-template-columns:2fr 1fr auto;align-items:end">
-<div class="field"><label for="q">Buscar por nombre, marca, código o auto</label><input id="q" name="q" placeholder="Filtro aceite Gol, NGK, kit distribución…" value=""/></div>
-<div class="field"><label for="categoria">Categoría</label><select id="categoria" name="categoria"><option value="">Todas</option>
-<option value="aceites">Aceites y fluidos</option><option value="filtros">Filtros</option><option value="distribucion">Kits de distribución</option><option value="encendido">Bujías y encendido</option><option value="frenos">Frenos</option><option value="suspension">Suspensión y dirección</option><option value="refrigeracion">Refrigeración</option><option value="embrague">Embrague</option><option value="correas">Correas y tensores</option><option value="electricidad">Baterías y electricidad</option><option value="otros">Otros</option></select></div>
-<div class="row-actions"><button class="btn">Buscar</button></div>
-<div class="full row-actions" style="gap:16px">
-<label class="check"><input name="bajo" onchange="this.form.submit()" type="checkbox" value="1"/> Solo para reponer</label>
-<label class="check"><input name="inactivos" onchange="this.form.submit()" type="checkbox" value="1"/> Ver dados de baja</label>
+<nav aria-label="Categorías" class="chips">
+<a class="chip on" href="index.html">Todas <b>69</b></a>
+<a class="chip" href="categoria-aceites/index.html">Aceites y fluidos <b>10</b></a>
+<a class="chip" href="categoria-filtros/index.html">Filtros <b>14</b></a>
+<a class="chip" href="categoria-distribucion/index.html">Kits de distribución <b>7</b></a>
+<a class="chip" href="categoria-encendido/index.html">Bujías y encendido <b>8</b></a>
+<a class="chip" href="categoria-frenos/index.html">Frenos <b>7</b></a>
+<a class="chip" href="categoria-suspension/index.html">Suspensión y dirección <b>6</b></a>
+<a class="chip" href="categoria-refrigeracion/index.html">Refrigeración <b>3</b></a>
+<a class="chip" href="categoria-embrague/index.html">Embrague <b>3</b></a>
+<a class="chip" href="categoria-correas/index.html">Correas y tensores <b>3</b></a>
+<a class="chip" href="categoria-electricidad/index.html">Baterías y electricidad <b>5</b></a>
+<a class="chip" href="categoria-otros/index.html">Otros <b>3</b></a>
+</nav>
+<div class="filtros">
+<span class="label">Filtrar</span>
+<select aria-label="Marca del repuesto" class="in" data-autoenviar="" name="marca"><option value="">Marca: todas</option><option value="Bosch">Bosch</option><option value="Castrol">Castrol</option><option value="Champion">Champion</option><option value="Cobreq">Cobreq</option><option value="Contitech">Contitech</option><option value="Corven">Corven</option><option value="Dayco">Dayco</option><option value="Denso">Denso</option><option value="Fram">Fram</option><option value="Fras-le">Fras-le</option><option value="Fremax">Fremax</option><option value="Fric-Rot">Fric-Rot</option><option value="Gates">Gates</option><option value="Genérica">Genérica</option><option value="Hipper Freios">Hipper Freios</option><option value="Jurid">Jurid</option><option value="Liqui Moly">Liqui Moly</option><option value="LuK">LuK</option><option value="Mahle">Mahle</option><option value="Mann">Mann</option><option value="Mobil">Mobil</option><option value="Monroe">Monroe</option><option value="Motul">Motul</option><option value="Moura">Moura</option><option value="NGK">NGK</option><option value="Osram">Osram</option><option value="Paraflu">Paraflu</option><option value="Philips">Philips</option><option value="SKF">SKF</option><option value="Sachs">Sachs</option><option value="Sadar">Sadar</option><option value="Shell">Shell</option><option value="TRW">TRW</option><option value="Total">Total</option><option value="Valeo">Valeo</option><option value="Valvoline">Valvoline</option><option value="Wahler">Wahler</option><option value="Wega">Wega</option><option value="Willard">Willard</option><option value="YPF">YPF</option></select>
+<input aria-label="Para qué auto" class="in" maxlength="60" name="para" placeholder="Para el auto (ej. Onix)" style="width:190px" value=""/>
+<label class="check"><input data-autoenviar="" name="bajo" type="checkbox" value="1"/> Solo para reponer</label>
+<label class="check"><input data-autoenviar="" name="inactivos" type="checkbox" value="1"/> Ver dados de baja</label>
+<div class="esp"></div>
+<span class="label">Ordenar</span>
+<select aria-label="Ordenar por" class="in" data-autoenviar="" name="orden">
+<option selected="" value="categoria">Categoría</option>
+<option value="nombre">Nombre A-Z</option>
+<option value="codigo">Código</option>
+<option value="marca">Marca</option>
+<option value="stock">Menos stock primero</option>
+<option value="precio">Precio (mayor)</option>
+</select>
 </div>
-</form>
-<div style="overflow-x:auto">
-<table class="data stock">
-<thead><tr><th>Código</th><th>Repuesto</th><th>Marca</th><th>Para</th><th>Stock</th><th>Precio</th></tr></thead>
+<div class="tabla-caja">
+<table class="tabla stock">
+<thead><tr>
+<th scope="col"><a href="index.html" title="Ordenar por esta columna">Código</a>
+</th>
+<th scope="col"><a href="index.html" title="Ordenar por esta columna">Repuesto</a>
+</th>
+<th scope="col"><a href="index.html" title="Ordenar por esta columna">Marca</a>
+</th>
+<th scope="col">Para</th>
+<th scope="col"><a aria-current="true" href="index.html" title="Ordenar por esta columna">Categoría ▾</a>
+</th>
+<th class="num" scope="col"><a href="index.html" title="Ordenar por esta columna">Stock</a>
+</th>
+<th class="num" scope="col"><a href="index.html" title="Ordenar por esta columna">Precio</a>
+</th>
+</tr></thead>
 <tbody>
-<tr class="grupo"><td colspan="6">Aceites y fluidos</td></tr>
 <tr>
-<td class="mono"><a href="7/index.html">ACE-0007</a></td>
-<td><a href="7/index.html" style="color:inherit;font-weight:600">Aceite de caja automática ATF</a><div class="muted mono" style="font-size:.8rem">Spirax S4 ATF HDX</div></td>
+<th class="mono" scope="row"><a href="7/index.html">ACE-0007</a></th>
+<td><a href="7/index.html" style="color:inherit;font-weight:600">Aceite de caja automática ATF</a><span class="sub mono">Spirax S4 ATF HDX</span></td>
 <td>Shell</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Cajas automáticas Aisin (Renegade, Toyota)</td>
-<td class="mono" style="white-space:nowrap">10 L</td>
-<td class="mono" style="white-space:nowrap">$ 18.800</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Cajas automáticas Aisin (Renegade, Toyota)</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">10 L</td>
+<td class="mono num">$ 18.800</td>
 </tr>
 <tr>
-<td class="mono"><a href="6/index.html">ACE-0006</a></td>
-<td><a href="6/index.html" style="color:inherit;font-weight:600">Aceite de caja manual 75W-90</a><div class="muted mono" style="font-size:.8rem">Gear 300</div></td>
+<th class="mono" scope="row"><a href="6/index.html">ACE-0006</a></th>
+<td><a href="6/index.html" style="color:inherit;font-weight:600">Aceite de caja manual 75W-90</a><span class="sub mono">Gear 300</span></td>
 <td>Motul</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Cajas manuales y diferenciales</td>
-<td class="mono" style="white-space:nowrap">8 L</td>
-<td class="mono" style="white-space:nowrap">$ 19.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Cajas manuales y diferenciales</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">8 L</td>
+<td class="mono num">$ 19.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="2/index.html">ACE-0002</a></td>
-<td><a href="2/index.html" style="color:inherit;font-weight:600">Aceite semisintético 10W-40</a><div class="muted mono" style="font-size:.8rem">Elaion F30</div></td>
+<th class="mono" scope="row"><a href="2/index.html">ACE-0002</a></th>
+<td><a href="2/index.html" style="color:inherit;font-weight:600">Aceite semisintético 10W-40</a><span class="sub mono">Elaion F30</span></td>
 <td>YPF</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Uso general nafta / GNC</td>
-<td class="mono" style="white-space:nowrap">60 L</td>
-<td class="mono" style="white-space:nowrap">$ 10.200</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Uso general nafta / GNC</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">60 L</td>
+<td class="mono num">$ 10.200</td>
 </tr>
 <tr>
-<td class="mono"><a href="3/index.html">ACE-0003</a></td>
-<td><a href="3/index.html" style="color:inherit;font-weight:600">Aceite semisintético 10W-40</a><div class="muted mono" style="font-size:.8rem">Magnatec 10W-40</div></td>
+<th class="mono" scope="row"><a href="3/index.html">ACE-0003</a></th>
+<td><a href="3/index.html" style="color:inherit;font-weight:600">Aceite semisintético 10W-40</a><span class="sub mono">Magnatec 10W-40</span></td>
 <td>Castrol</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Uso general nafta</td>
-<td class="mono" style="white-space:nowrap">24 L</td>
-<td class="mono" style="white-space:nowrap">$ 11.200</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Uso general nafta</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">24 L</td>
+<td class="mono num">$ 11.200</td>
 </tr>
 <tr>
-<td class="mono"><a href="5/index.html">ACE-0005</a></td>
-<td><a href="5/index.html" style="color:inherit;font-weight:600">Aceite sintético 0W-20</a><div class="muted mono" style="font-size:.8rem">Super 3000 0W-20</div></td>
+<th class="mono" scope="row"><a href="5/index.html">ACE-0005</a></th>
+<td><a href="5/index.html" style="color:inherit;font-weight:600">Aceite sintético 0W-20</a><span class="sub mono">Super 3000 0W-20</span></td>
 <td>Mobil</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Toyota, Honda, motores híbridos y japoneses</td>
-<td class="mono" style="white-space:nowrap">12 L</td>
-<td class="mono" style="white-space:nowrap">$ 16.900</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Toyota, Honda, motores híbridos y japoneses</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">12 L</td>
+<td class="mono num">$ 16.900</td>
 </tr>
 <tr>
-<td class="mono"><a href="1/index.html">ACE-0001</a></td>
-<td><a href="1/index.html" style="color:inherit;font-weight:600">Aceite sintético 5W-30</a><div class="muted mono" style="font-size:.8rem">Helix HX8 ECT</div></td>
+<th class="mono" scope="row"><a href="1/index.html">ACE-0001</a></th>
+<td><a href="1/index.html" style="color:inherit;font-weight:600">Aceite sintético 5W-30</a><span class="sub mono">Helix HX8 ECT</span></td>
 <td>Shell</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Motores nafta y diésel modernos (VW, Peugeot, Renault)</td>
-<td class="mono" style="white-space:nowrap">40 L</td>
-<td class="mono" style="white-space:nowrap">$ 14.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Motores nafta y diésel modernos (VW, Peugeot, Renault)</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">40 L</td>
+<td class="mono num">$ 14.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="4/index.html">ACE-0004</a></td>
-<td><a href="4/index.html" style="color:inherit;font-weight:600">Aceite sintético 5W-40</a><div class="muted mono" style="font-size:.8rem">Quartz 9000</div></td>
+<th class="mono" scope="row"><a href="4/index.html">ACE-0004</a></th>
+<td><a href="4/index.html" style="color:inherit;font-weight:600">Aceite sintético 5W-40</a><span class="sub mono">Quartz 9000</span></td>
 <td>Total</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat, Jeep, Peugeot, Citroën</td>
-<td class="mono" style="white-space:nowrap">28 L</td>
-<td class="mono" style="white-space:nowrap">$ 14.800</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat, Jeep, Peugeot, Citroën</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">28 L</td>
+<td class="mono num">$ 14.800</td>
 </tr>
 <tr>
-<td class="mono"><a href="10/index.html">ACE-0010</a></td>
-<td><a href="10/index.html" style="color:inherit;font-weight:600">Líquido de dirección hidráulica</a><div class="muted mono" style="font-size:.8rem">Power Steering Fluid</div></td>
+<th class="mono" scope="row"><a href="10/index.html">ACE-0010</a></th>
+<td><a href="10/index.html" style="color:inherit;font-weight:600">Líquido de dirección hidráulica</a><span class="sub mono">Power Steering Fluid</span></td>
 <td>Valvoline</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Dirección hidráulica</td>
-<td class="mono" style="white-space:nowrap">6 L</td>
-<td class="mono" style="white-space:nowrap">$ 11.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Dirección hidráulica</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">6 L</td>
+<td class="mono num">$ 11.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="9/index.html">ACE-0009</a></td>
-<td><a href="9/index.html" style="color:inherit;font-weight:600">Líquido de frenos DOT 4</a><div class="muted mono" style="font-size:.8rem">DOT 4 500 ml</div></td>
+<th class="mono" scope="row"><a href="9/index.html">ACE-0009</a></th>
+<td><a href="9/index.html" style="color:inherit;font-weight:600">Líquido de frenos DOT 4</a><span class="sub mono">DOT 4 500 ml</span></td>
 <td>Bosch</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Todos</td>
-<td class="mono" style="white-space:nowrap">10 u.</td>
-<td class="mono" style="white-space:nowrap">$ 9.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Todos</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">10 u.</td>
+<td class="mono num">$ 9.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="8/index.html">ACE-0008</a></td>
-<td><a href="8/index.html" style="color:inherit;font-weight:600">Líquido refrigerante orgánico listo para usar</a><div class="muted mono" style="font-size:.8rem">Paraflu UP</div></td>
+<th class="mono" scope="row"><a href="8/index.html">ACE-0008</a></th>
+<td><a href="8/index.html" style="color:inherit;font-weight:600">Líquido refrigerante orgánico listo para usar</a><span class="sub mono">Paraflu UP</span></td>
 <td>Paraflu</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat, Jeep, VW, Chevrolet</td>
-<td class="mono" style="white-space:nowrap">20 L</td>
-<td class="mono" style="white-space:nowrap">$ 6.200</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat, Jeep, VW, Chevrolet</td>
+<td><span class="tag">Aceites y fluidos</span></td>
+<td class="mono num">20 L</td>
+<td class="mono num">$ 6.200</td>
 </tr>
-<tr class="grupo"><td colspan="6">Correas y tensores</td></tr>
 <tr>
-<td class="mono"><a href="59/index.html">COR-0001</a></td>
-<td><a href="59/index.html" style="color:inherit;font-weight:600">Correa poly-V de accesorios 6PK1070</a><div class="muted mono" style="font-size:.8rem">6PK1070</div></td>
+<th class="mono" scope="row"><a href="59/index.html">COR-0001</a></th>
+<td><a href="59/index.html" style="color:inherit;font-weight:600">Correa poly-V de accesorios 6PK1070</a><span class="sub mono">6PK1070</span></td>
 <td>Gates</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol 1.6 con aire</td>
-<td class="mono" style="white-space:nowrap">4 u.</td>
-<td class="mono" style="white-space:nowrap">$ 21.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol 1.6 con aire</td>
+<td><span class="tag">Correas y tensores</span></td>
+<td class="mono num">4 u.</td>
+<td class="mono num">$ 21.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="60/index.html">COR-0002</a></td>
-<td><a href="60/index.html" style="color:inherit;font-weight:600">Correa poly-V de accesorios 6PK1200</a><div class="muted mono" style="font-size:.8rem">6PK1200</div></td>
+<th class="mono" scope="row"><a href="60/index.html">COR-0002</a></th>
+<td><a href="60/index.html" style="color:inherit;font-weight:600">Correa poly-V de accesorios 6PK1200</a><span class="sub mono">6PK1200</span></td>
 <td>Dayco</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat Palio / Siena 1.4 con aire</td>
-<td class="mono" style="white-space:nowrap">4 u.</td>
-<td class="mono" style="white-space:nowrap">$ 22.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat Palio / Siena 1.4 con aire</td>
+<td><span class="tag">Correas y tensores</span></td>
+<td class="mono num">4 u.</td>
+<td class="mono num">$ 22.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="61/index.html">COR-0003</a></td>
-<td><a href="61/index.html" style="color:inherit;font-weight:600">Tensor de correa de accesorios</a><div class="muted mono" style="font-size:.8rem">VKM 31025</div></td>
+<th class="mono" scope="row"><a href="61/index.html">COR-0003</a></th>
+<td><a href="61/index.html" style="color:inherit;font-weight:600">Tensor de correa de accesorios</a><span class="sub mono">VKM 31025</span></td>
 <td>SKF</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol / Fox 1.6</td>
-<td class="mono" style="white-space:nowrap">2 u.</td>
-<td class="mono" style="white-space:nowrap">$ 59.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol / Fox 1.6</td>
+<td><span class="tag">Correas y tensores</span></td>
+<td class="mono num">2 u.</td>
+<td class="mono num">$ 59.000</td>
 </tr>
-<tr class="grupo"><td colspan="6">Kits de distribución</td></tr>
 <tr>
-<td class="mono"><a href="31/index.html">DIS-0007</a></td>
-<td><a href="31/index.html" style="color:inherit;font-weight:600">Bomba de agua</a><div class="muted mono" style="font-size:.8rem">VKPC 81230</div></td>
+<th class="mono" scope="row"><a href="31/index.html">DIS-0007</a></th>
+<td><a href="31/index.html" style="color:inherit;font-weight:600">Bomba de agua</a><span class="sub mono">VKPC 81230</span></td>
 <td>SKF</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol / Voyage 1.6 8v</td>
-<td class="mono" style="white-space:nowrap">2 u.</td>
-<td class="mono" style="white-space:nowrap">$ 58.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol / Voyage 1.6 8v</td>
+<td><span class="tag">Kits de distribución</span></td>
+<td class="mono num">2 u.</td>
+<td class="mono num">$ 58.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="25/index.html">DIS-0001</a></td>
-<td><a href="25/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><div class="muted mono" style="font-size:.8rem">VKMA 01250</div></td>
+<th class="mono" scope="row"><a href="25/index.html">DIS-0001</a></th>
+<td><a href="25/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><span class="sub mono">VKMA 01250</span></td>
 <td>SKF</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol / Voyage / Suran 1.6 8v</td>
-<td class="mono" style="white-space:nowrap">3 kit</td>
-<td class="mono" style="white-space:nowrap">$ 108.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol / Voyage / Suran 1.6 8v</td>
+<td><span class="tag">Kits de distribución</span></td>
+<td class="mono num">3 kit</td>
+<td class="mono num">$ 108.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="26/index.html">DIS-0002</a></td>
-<td><a href="26/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><div class="muted mono" style="font-size:.8rem">K015578XS</div></td>
+<th class="mono" scope="row"><a href="26/index.html">DIS-0002</a></th>
+<td><a href="26/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><span class="sub mono">K015578XS</span></td>
 <td>Gates</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat Palio / Siena / Uno 1.4 Fire</td>
-<td class="mono" style="white-space:nowrap">3 kit</td>
-<td class="mono" style="white-space:nowrap">$ 97.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat Palio / Siena / Uno 1.4 Fire</td>
+<td><span class="tag">Kits de distribución</span></td>
+<td class="mono num">3 kit</td>
+<td class="mono num">$ 97.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="27/index.html">DIS-0003</a></td>
-<td><a href="27/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><div class="muted mono" style="font-size:.8rem">KTB 427</div></td>
+<th class="mono" scope="row"><a href="27/index.html">DIS-0003</a></th>
+<td><a href="27/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><span class="sub mono">KTB 427</span></td>
 <td>Dayco</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Chevrolet Onix / Prisma 1.4</td>
-<td class="mono" style="white-space:nowrap">2 kit</td>
-<td class="mono" style="white-space:nowrap">$ 105.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Chevrolet Onix / Prisma 1.4</td>
+<td><span class="tag">Kits de distribución</span></td>
+<td class="mono num">2 kit</td>
+<td class="mono num">$ 105.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="29/index.html">DIS-0005</a></td>
-<td><a href="29/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><div class="muted mono" style="font-size:.8rem">CT 1092 K1</div></td>
+<th class="mono" scope="row"><a href="29/index.html">DIS-0005</a></th>
+<td><a href="29/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><span class="sub mono">CT 1092 K1</span></td>
 <td>Contitech</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Renault Sandero / Logan / Kangoo 1.6 8v</td>
-<td class="mono" style="white-space:nowrap">2 kit</td>
-<td class="mono" style="white-space:nowrap">$ 93.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Renault Sandero / Logan / Kangoo 1.6 8v</td>
+<td><span class="tag">Kits de distribución</span></td>
+<td class="mono num">2 kit</td>
+<td class="mono num">$ 93.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="30/index.html">DIS-0006</a></td>
-<td><a href="30/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><div class="muted mono" style="font-size:.8rem">K015644XS</div></td>
+<th class="mono" scope="row"><a href="30/index.html">DIS-0006</a></th>
+<td><a href="30/index.html" style="color:inherit;font-weight:600">Kit de distribución (correa + tensor)</a><span class="sub mono">K015644XS</span></td>
 <td>Gates</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Ford Ka / Fiesta 1.5 y 1.6 Sigma</td>
-<td class="mono" style="white-space:nowrap">2 kit</td>
-<td class="mono" style="white-space:nowrap">$ 118.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Ford Ka / Fiesta 1.5 y 1.6 Sigma</td>
+<td><span class="tag">Kits de distribución</span></td>
+<td class="mono num">2 kit</td>
+<td class="mono num">$ 118.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="28/index.html">DIS-0004</a></td>
-<td><a href="28/index.html" style="color:inherit;font-weight:600">Kit de distribución con bomba de agua</a><div class="muted mono" style="font-size:.8rem">VKMC 03316</div></td>
+<th class="mono" scope="row"><a href="28/index.html">DIS-0004</a></th>
+<td><a href="28/index.html" style="color:inherit;font-weight:600">Kit de distribución con bomba de agua</a><span class="sub mono">VKMC 03316</span></td>
 <td>SKF</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Peugeot 207 / 208 / Partner 1.4 y 1.6</td>
-<td class="mono" style="white-space:nowrap">2 kit</td>
-<td class="mono" style="white-space:nowrap">$ 215.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Peugeot 207 / 208 / Partner 1.4 y 1.6</td>
+<td><span class="tag">Kits de distribución</span></td>
+<td class="mono num">2 kit</td>
+<td class="mono num">$ 215.000</td>
 </tr>
-<tr class="grupo"><td colspan="6">Baterías y electricidad</td></tr>
 <tr>
-<td class="mono"><a href="62/index.html">ELE-0001</a></td>
-<td><a href="62/index.html" style="color:inherit;font-weight:600">Batería 12V 65 Ah</a><div class="muted mono" style="font-size:.8rem">M22GD</div></td>
+<th class="mono" scope="row"><a href="62/index.html">ELE-0001</a></th>
+<td><a href="62/index.html" style="color:inherit;font-weight:600">Batería 12V 65 Ah</a><span class="sub mono">M22GD</span></td>
 <td>Moura</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Autos medianos nafta</td>
-<td class="mono" style="white-space:nowrap">3 u.</td>
-<td class="mono" style="white-space:nowrap">$ 215.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Autos medianos nafta</td>
+<td><span class="tag">Baterías y electricidad</span></td>
+<td class="mono num">3 u.</td>
+<td class="mono num">$ 215.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="63/index.html">ELE-0002</a></td>
-<td><a href="63/index.html" style="color:inherit;font-weight:600">Batería 12V 75 Ah</a><div class="muted mono" style="font-size:.8rem">UB 740</div></td>
+<th class="mono" scope="row"><a href="63/index.html">ELE-0002</a></th>
+<td><a href="63/index.html" style="color:inherit;font-weight:600">Batería 12V 75 Ah</a><span class="sub mono">UB 740</span></td>
 <td>Willard</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">SUV, diésel y autos con start-stop</td>
-<td class="mono" style="white-space:nowrap">2 u.</td>
-<td class="mono" style="white-space:nowrap">$ 259.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">SUV, diésel y autos con start-stop</td>
+<td><span class="tag">Baterías y electricidad</span></td>
+<td class="mono num">2 u.</td>
+<td class="mono num">$ 259.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="64/index.html">ELE-0003</a></td>
-<td><a href="64/index.html" style="color:inherit;font-weight:600">Lámpara H4 60/55 W</a><div class="muted mono" style="font-size:.8rem">12342PRC1</div></td>
+<th class="mono" scope="row"><a href="64/index.html">ELE-0003</a></th>
+<td><a href="64/index.html" style="color:inherit;font-weight:600">Lámpara H4 60/55 W</a><span class="sub mono">12342PRC1</span></td>
 <td>Philips</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Ópticas con H4</td>
-<td class="mono" style="white-space:nowrap">10 u.</td>
-<td class="mono" style="white-space:nowrap">$ 11.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Ópticas con H4</td>
+<td><span class="tag">Baterías y electricidad</span></td>
+<td class="mono num">10 u.</td>
+<td class="mono num">$ 11.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="65/index.html">ELE-0004</a></td>
-<td><a href="65/index.html" style="color:inherit;font-weight:600">Lámpara H7 55 W</a><div class="muted mono" style="font-size:.8rem">64210</div></td>
+<th class="mono" scope="row"><a href="65/index.html">ELE-0004</a></th>
+<td><a href="65/index.html" style="color:inherit;font-weight:600">Lámpara H7 55 W</a><span class="sub mono">64210</span></td>
 <td>Osram</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Ópticas con H7</td>
-<td class="mono" style="white-space:nowrap">10 u.</td>
-<td class="mono" style="white-space:nowrap">$ 12.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Ópticas con H7</td>
+<td><span class="tag">Baterías y electricidad</span></td>
+<td class="mono num">10 u.</td>
+<td class="mono num">$ 12.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="66/index.html">ELE-0005</a></td>
-<td><a href="66/index.html" style="color:inherit;font-weight:600">Sonda lambda (sensor de oxígeno)</a><div class="muted mono" style="font-size:.8rem">0 258 006 537</div></td>
+<th class="mono" scope="row"><a href="66/index.html">ELE-0005</a></th>
+<td><a href="66/index.html" style="color:inherit;font-weight:600">Sonda lambda (sensor de oxígeno)</a><span class="sub mono">0 258 006 537</span></td>
 <td>Bosch</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW / Fiat / Chevrolet, 4 cables</td>
-<td class="mono" style="white-space:nowrap">2 u.</td>
-<td class="mono" style="white-space:nowrap">$ 132.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW / Fiat / Chevrolet, 4 cables</td>
+<td><span class="tag">Baterías y electricidad</span></td>
+<td class="mono num">2 u.</td>
+<td class="mono num">$ 132.000</td>
 </tr>
-<tr class="grupo"><td colspan="6">Embrague</td></tr>
 <tr>
-<td class="mono"><a href="56/index.html">EMB-0001</a></td>
-<td><a href="56/index.html" style="color:inherit;font-weight:600">Kit de embrague (placa + disco + rulemán)</a><div class="muted mono" style="font-size:.8rem">3000 951 081</div></td>
+<th class="mono" scope="row"><a href="56/index.html">EMB-0001</a></th>
+<td><a href="56/index.html" style="color:inherit;font-weight:600">Kit de embrague (placa + disco + rulemán)</a><span class="sub mono">3000 951 081</span></td>
 <td>Sachs</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol Trend / Voyage 1.6</td>
-<td class="mono" style="white-space:nowrap"><span class="sem alta">1 kit</span></td>
-<td class="mono" style="white-space:nowrap">$ 245.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol Trend / Voyage 1.6</td>
+<td><span class="tag">Embrague</span></td>
+<td class="mono num"><span class="sem alta">1 kit</span></td>
+<td class="mono num">$ 245.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="57/index.html">EMB-0002</a></td>
-<td><a href="57/index.html" style="color:inherit;font-weight:600">Kit de embrague (placa + disco + rulemán)</a><div class="muted mono" style="font-size:.8rem">620 3126 00</div></td>
+<th class="mono" scope="row"><a href="57/index.html">EMB-0002</a></th>
+<td><a href="57/index.html" style="color:inherit;font-weight:600">Kit de embrague (placa + disco + rulemán)</a><span class="sub mono">620 3126 00</span></td>
 <td>LuK</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat Palio / Siena 1.4 Fire</td>
-<td class="mono" style="white-space:nowrap"><span class="sem alta">1 kit</span></td>
-<td class="mono" style="white-space:nowrap">$ 225.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat Palio / Siena 1.4 Fire</td>
+<td><span class="tag">Embrague</span></td>
+<td class="mono num"><span class="sem alta">1 kit</span></td>
+<td class="mono num">$ 225.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="58/index.html">EMB-0003</a></td>
-<td><a href="58/index.html" style="color:inherit;font-weight:600">Kit de embrague (placa + disco + rulemán)</a><div class="muted mono" style="font-size:.8rem">828 411</div></td>
+<th class="mono" scope="row"><a href="58/index.html">EMB-0003</a></th>
+<td><a href="58/index.html" style="color:inherit;font-weight:600">Kit de embrague (placa + disco + rulemán)</a><span class="sub mono">828 411</span></td>
 <td>Valeo</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Chevrolet Onix / Prisma 1.4</td>
-<td class="mono" style="white-space:nowrap"><span class="sem alta">1 kit</span></td>
-<td class="mono" style="white-space:nowrap">$ 235.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Chevrolet Onix / Prisma 1.4</td>
+<td><span class="tag">Embrague</span></td>
+<td class="mono num"><span class="sem alta">1 kit</span></td>
+<td class="mono num">$ 235.000</td>
 </tr>
-<tr class="grupo"><td colspan="6">Bujías y encendido</td></tr>
 <tr>
-<td class="mono"><a href="39/index.html">ENC-0008</a></td>
-<td><a href="39/index.html" style="color:inherit;font-weight:600">Bobina de encendido</a><div class="muted mono" style="font-size:.8rem">0 221 504 470</div></td>
+<th class="mono" scope="row"><a href="39/index.html">ENC-0008</a></th>
+<td><a href="39/index.html" style="color:inherit;font-weight:600">Bobina de encendido</a><span class="sub mono">0 221 504 470</span></td>
 <td>Bosch</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol / Voyage / Fox 1.6</td>
-<td class="mono" style="white-space:nowrap">2 u.</td>
-<td class="mono" style="white-space:nowrap">$ 92.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol / Voyage / Fox 1.6</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">2 u.</td>
+<td class="mono num">$ 92.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="36/index.html">ENC-0005</a></td>
-<td><a href="36/index.html" style="color:inherit;font-weight:600">Bujía de cobre</a><div class="muted mono" style="font-size:.8rem">RC9YC</div></td>
+<th class="mono" scope="row"><a href="36/index.html">ENC-0005</a></th>
+<td><a href="36/index.html" style="color:inherit;font-weight:600">Bujía de cobre</a><span class="sub mono">RC9YC</span></td>
 <td>Champion</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Uso general, autos más viejos</td>
-<td class="mono" style="white-space:nowrap">12 u.</td>
-<td class="mono" style="white-space:nowrap">$ 4.400</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Uso general, autos más viejos</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">12 u.</td>
+<td class="mono num">$ 4.400</td>
 </tr>
 <tr>
-<td class="mono"><a href="35/index.html">ENC-0004</a></td>
-<td><a href="35/index.html" style="color:inherit;font-weight:600">Bujía de doble platino</a><div class="muted mono" style="font-size:.8rem">FR7DPP33</div></td>
+<th class="mono" scope="row"><a href="35/index.html">ENC-0004</a></th>
+<td><a href="35/index.html" style="color:inherit;font-weight:600">Bujía de doble platino</a><span class="sub mono">FR7DPP33</span></td>
 <td>Bosch</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW, Peugeot, Citroën</td>
-<td class="mono" style="white-space:nowrap">12 u.</td>
-<td class="mono" style="white-space:nowrap">$ 15.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW, Peugeot, Citroën</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">12 u.</td>
+<td class="mono num">$ 15.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="34/index.html">ENC-0003</a></td>
-<td><a href="34/index.html" style="color:inherit;font-weight:600">Bujía de iridio</a><div class="muted mono" style="font-size:.8rem">ILKAR7B11</div></td>
+<th class="mono" scope="row"><a href="34/index.html">ENC-0003</a></th>
+<td><a href="34/index.html" style="color:inherit;font-weight:600">Bujía de iridio</a><span class="sub mono">ILKAR7B11</span></td>
 <td>NGK</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Toyota, Jeep Renegade 1.3 T270, motores modernos</td>
-<td class="mono" style="white-space:nowrap">8 u.</td>
-<td class="mono" style="white-space:nowrap">$ 25.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Toyota, Jeep Renegade 1.3 T270, motores modernos</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">8 u.</td>
+<td class="mono num">$ 25.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="37/index.html">ENC-0006</a></td>
-<td><a href="37/index.html" style="color:inherit;font-weight:600">Bujía de iridio</a><div class="muted mono" style="font-size:.8rem">IK20TT</div></td>
+<th class="mono" scope="row"><a href="37/index.html">ENC-0006</a></th>
+<td><a href="37/index.html" style="color:inherit;font-weight:600">Bujía de iridio</a><span class="sub mono">IK20TT</span></td>
 <td>Denso</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Honda, Toyota y motores de alta compresión</td>
-<td class="mono" style="white-space:nowrap">8 u.</td>
-<td class="mono" style="white-space:nowrap">$ 22.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Honda, Toyota y motores de alta compresión</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">8 u.</td>
+<td class="mono num">$ 22.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="32/index.html">ENC-0001</a></td>
-<td><a href="32/index.html" style="color:inherit;font-weight:600">Bujía de níquel</a><div class="muted mono" style="font-size:.8rem">BKR6E</div></td>
+<th class="mono" scope="row"><a href="32/index.html">ENC-0001</a></th>
+<td><a href="32/index.html" style="color:inherit;font-weight:600">Bujía de níquel</a><span class="sub mono">BKR6E</span></td>
 <td>NGK</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat Fire, Renault 1.6 8v, Chevrolet 1.4, VW 1.6</td>
-<td class="mono" style="white-space:nowrap">32 u.</td>
-<td class="mono" style="white-space:nowrap">$ 5.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat Fire, Renault 1.6 8v, Chevrolet 1.4, VW 1.6</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">32 u.</td>
+<td class="mono num">$ 5.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="33/index.html">ENC-0002</a></td>
-<td><a href="33/index.html" style="color:inherit;font-weight:600">Bujía de níquel</a><div class="muted mono" style="font-size:.8rem">BKR5E</div></td>
+<th class="mono" scope="row"><a href="33/index.html">ENC-0002</a></th>
+<td><a href="33/index.html" style="color:inherit;font-weight:600">Bujía de níquel</a><span class="sub mono">BKR5E</span></td>
 <td>NGK</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Motores con GNC y de baja compresión</td>
-<td class="mono" style="white-space:nowrap">16 u.</td>
-<td class="mono" style="white-space:nowrap">$ 5.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Motores con GNC y de baja compresión</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">16 u.</td>
+<td class="mono num">$ 5.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="38/index.html">ENC-0007</a></td>
-<td><a href="38/index.html" style="color:inherit;font-weight:600">Juego de cables de bujía</a><div class="muted mono" style="font-size:.8rem">F 000 99C 106</div></td>
+<th class="mono" scope="row"><a href="38/index.html">ENC-0007</a></th>
+<td><a href="38/index.html" style="color:inherit;font-weight:600">Juego de cables de bujía</a><span class="sub mono">F 000 99C 106</span></td>
 <td>Bosch</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat Palio / Siena 1.4 Fire</td>
-<td class="mono" style="white-space:nowrap">3 jgo.</td>
-<td class="mono" style="white-space:nowrap">$ 34.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat Palio / Siena 1.4 Fire</td>
+<td><span class="tag">Bujías y encendido</span></td>
+<td class="mono num">3 jgo.</td>
+<td class="mono num">$ 34.000</td>
 </tr>
-<tr class="grupo"><td colspan="6">Filtros</td></tr>
 <tr>
-<td class="mono"><a href="11/index.html">FIL-0001</a></td>
-<td><a href="11/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><div class="muted mono" style="font-size:.8rem">W 712/75</div></td>
+<th class="mono" scope="row"><a href="11/index.html">FIL-0001</a></th>
+<td><a href="11/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><span class="sub mono">W 712/75</span></td>
 <td>Mann</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol Trend / Voyage / Suran / Fox 1.6</td>
-<td class="mono" style="white-space:nowrap">10 u.</td>
-<td class="mono" style="white-space:nowrap">$ 12.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol Trend / Voyage / Suran / Fox 1.6</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">10 u.</td>
+<td class="mono num">$ 12.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="12/index.html">FIL-0002</a></td>
-<td><a href="12/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><div class="muted mono" style="font-size:.8rem">PH 5949</div></td>
+<th class="mono" scope="row"><a href="12/index.html">FIL-0002</a></th>
+<td><a href="12/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><span class="sub mono">PH 5949</span></td>
 <td>Fram</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat Palio / Siena / Uno 1.4 Fire</td>
-<td class="mono" style="white-space:nowrap">8 u.</td>
-<td class="mono" style="white-space:nowrap">$ 11.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat Palio / Siena / Uno 1.4 Fire</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">8 u.</td>
+<td class="mono num">$ 11.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="13/index.html">FIL-0003</a></td>
-<td><a href="13/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><div class="muted mono" style="font-size:.8rem">WO-200</div></td>
+<th class="mono" scope="row"><a href="13/index.html">FIL-0003</a></th>
+<td><a href="13/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><span class="sub mono">WO-200</span></td>
 <td>Wega</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Chevrolet Onix / Prisma / Cobalt / Spin</td>
-<td class="mono" style="white-space:nowrap">8 u.</td>
-<td class="mono" style="white-space:nowrap">$ 10.200</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Chevrolet Onix / Prisma / Cobalt / Spin</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">8 u.</td>
+<td class="mono num">$ 10.200</td>
 </tr>
 <tr>
-<td class="mono"><a href="14/index.html">FIL-0004</a></td>
-<td><a href="14/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><div class="muted mono" style="font-size:.8rem">OC 1188</div></td>
+<th class="mono" scope="row"><a href="14/index.html">FIL-0004</a></th>
+<td><a href="14/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><span class="sub mono">OC 1188</span></td>
 <td>Mahle</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Jeep Renegade / Fiat Toro 1.8 E.torQ</td>
-<td class="mono" style="white-space:nowrap">6 u.</td>
-<td class="mono" style="white-space:nowrap">$ 15.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Jeep Renegade / Fiat Toro 1.8 E.torQ</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">6 u.</td>
+<td class="mono num">$ 15.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="15/index.html">FIL-0005</a></td>
-<td><a href="15/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><div class="muted mono" style="font-size:.8rem">0 986 B00 024</div></td>
+<th class="mono" scope="row"><a href="15/index.html">FIL-0005</a></th>
+<td><a href="15/index.html" style="color:inherit;font-weight:600">Filtro de aceite</a><span class="sub mono">0 986 B00 024</span></td>
 <td>Bosch</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Toyota Etios / Yaris / Corolla</td>
-<td class="mono" style="white-space:nowrap">6 u.</td>
-<td class="mono" style="white-space:nowrap">$ 11.800</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Toyota Etios / Yaris / Corolla</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">6 u.</td>
+<td class="mono num">$ 11.800</td>
 </tr>
 <tr>
-<td class="mono"><a href="16/index.html">FIL-0006</a></td>
-<td><a href="16/index.html" style="color:inherit;font-weight:600">Filtro de aceite (cartucho)</a><div class="muted mono" style="font-size:.8rem">HU 711/51 x</div></td>
+<th class="mono" scope="row"><a href="16/index.html">FIL-0006</a></th>
+<td><a href="16/index.html" style="color:inherit;font-weight:600">Filtro de aceite (cartucho)</a><span class="sub mono">HU 711/51 x</span></td>
 <td>Mann</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Peugeot 208 / 2008 / Citroën C3 1.6</td>
-<td class="mono" style="white-space:nowrap">5 u.</td>
-<td class="mono" style="white-space:nowrap">$ 14.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Peugeot 208 / 2008 / Citroën C3 1.6</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">5 u.</td>
+<td class="mono num">$ 14.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="17/index.html">FIL-0007</a></td>
-<td><a href="17/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><div class="muted mono" style="font-size:.8rem">C 27 009</div></td>
+<th class="mono" scope="row"><a href="17/index.html">FIL-0007</a></th>
+<td><a href="17/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><span class="sub mono">C 27 009</span></td>
 <td>Mann</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol Trend / Voyage 1.6</td>
-<td class="mono" style="white-space:nowrap">6 u.</td>
-<td class="mono" style="white-space:nowrap">$ 17.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol Trend / Voyage 1.6</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">6 u.</td>
+<td class="mono num">$ 17.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="18/index.html">FIL-0008</a></td>
-<td><a href="18/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><div class="muted mono" style="font-size:.8rem">JFA-0H54</div></td>
+<th class="mono" scope="row"><a href="18/index.html">FIL-0008</a></th>
+<td><a href="18/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><span class="sub mono">JFA-0H54</span></td>
 <td>Wega</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Chevrolet Onix / Prisma</td>
-<td class="mono" style="white-space:nowrap">5 u.</td>
-<td class="mono" style="white-space:nowrap">$ 15.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Chevrolet Onix / Prisma</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">5 u.</td>
+<td class="mono num">$ 15.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="19/index.html">FIL-0009</a></td>
-<td><a href="19/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><div class="muted mono" style="font-size:.8rem">CA 11920</div></td>
+<th class="mono" scope="row"><a href="19/index.html">FIL-0009</a></th>
+<td><a href="19/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><span class="sub mono">CA 11920</span></td>
 <td>Fram</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Jeep Renegade / Fiat Toro / Compass</td>
-<td class="mono" style="white-space:nowrap">4 u.</td>
-<td class="mono" style="white-space:nowrap">$ 24.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Jeep Renegade / Fiat Toro / Compass</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">4 u.</td>
+<td class="mono num">$ 24.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="20/index.html">FIL-0010</a></td>
-<td><a href="20/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><div class="muted mono" style="font-size:.8rem">LX 3499</div></td>
+<th class="mono" scope="row"><a href="20/index.html">FIL-0010</a></th>
+<td><a href="20/index.html" style="color:inherit;font-weight:600">Filtro de aire</a><span class="sub mono">LX 3499</span></td>
 <td>Mahle</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Fiat Cronos / Argo</td>
-<td class="mono" style="white-space:nowrap">4 u.</td>
-<td class="mono" style="white-space:nowrap">$ 19.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Fiat Cronos / Argo</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">4 u.</td>
+<td class="mono num">$ 19.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="21/index.html">FIL-0011</a></td>
-<td><a href="21/index.html" style="color:inherit;font-weight:600">Filtro de combustible</a><div class="muted mono" style="font-size:.8rem">0 986 450 108</div></td>
+<th class="mono" scope="row"><a href="21/index.html">FIL-0011</a></th>
+<td><a href="21/index.html" style="color:inherit;font-weight:600">Filtro de combustible</a><span class="sub mono">0 986 450 108</span></td>
 <td>Bosch</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Nafta inyección, universal en línea</td>
-<td class="mono" style="white-space:nowrap">8 u.</td>
-<td class="mono" style="white-space:nowrap">$ 13.500</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Nafta inyección, universal en línea</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">8 u.</td>
+<td class="mono num">$ 13.500</td>
 </tr>
 <tr>
-<td class="mono"><a href="22/index.html">FIL-0012</a></td>
-<td><a href="22/index.html" style="color:inherit;font-weight:600">Filtro de combustible diésel</a><div class="muted mono" style="font-size:.8rem">WK 939/16 x</div></td>
+<th class="mono" scope="row"><a href="22/index.html">FIL-0012</a></th>
+<td><a href="22/index.html" style="color:inherit;font-weight:600">Filtro de combustible diésel</a><span class="sub mono">WK 939/16 x</span></td>
 <td>Mann</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Toyota Hilux / Ford Ranger diésel</td>
-<td class="mono" style="white-space:nowrap">3 u.</td>
-<td class="mono" style="white-space:nowrap">$ 39.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Toyota Hilux / Ford Ranger diésel</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">3 u.</td>
+<td class="mono num">$ 39.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="23/index.html">FIL-0013</a></td>
-<td><a href="23/index.html" style="color:inherit;font-weight:600">Filtro de habitáculo (polen)</a><div class="muted mono" style="font-size:.8rem">CU 2559</div></td>
+<th class="mono" scope="row"><a href="23/index.html">FIL-0013</a></th>
+<td><a href="23/index.html" style="color:inherit;font-weight:600">Filtro de habitáculo (polen)</a><span class="sub mono">CU 2559</span></td>
 <td>Mann</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">VW Gol Trend / Voyage / Saveiro</td>
-<td class="mono" style="white-space:nowrap">6 u.</td>
-<td class="mono" style="white-space:nowrap">$ 14.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">VW Gol Trend / Voyage / Saveiro</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">6 u.</td>
+<td class="mono num">$ 14.000</td>
 </tr>
 <tr>
-<td class="mono"><a href="24/index.html">FIL-0014</a></td>
-<td><a href="24/index.html" style="color:inherit;font-weight:600">Filtro de habitáculo carbón activado</a><div class="muted mono" style="font-size:.8rem">LAK 1186</div></td>
+<th class="mono" scope="row"><a href="24/index.html">FIL-0014</a></th>
+<td><a href="24/index.html" style="color:inherit;font-weight:600">Filtro de habitáculo carbón activado</a><span class="sub mono">LAK 1186</span></td>
 <td>Mahle</td>
-<td class="muted" style="font-size:.86rem;max-width:260px">Jeep Renegade / Fiat Toro</td>
-<td class="mono" style="white-space:nowrap">4 u.</td>
-<td class="mono" style="white-space:nowrap">$ 26.000</td>
+<td class="muted" style="font-size:.84rem;max-width:280px">Jeep Renegade / Fiat Toro</td>
+<td><span class="tag">Filtros</span></td>
+<td class="mono num">4 u.</td>
+<td class="mono num">$ 26.000</td>
 </tr>
 </tbody>
 </table>
@@ -459,7 +540,7 @@
 <nav aria-label="Páginas" class="pager">
 <span>Anteriores</span> <span>Página 1 de 2</span>
 <a href="index.html" rel="next">Siguientes</a> </nav>
-</div>
+</form>
 </main>
 <div id="demo-aviso" style="position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:99999;background:#111418;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;white-space:nowrap">
 <span>Demo con datos ficticios</span><a href="#" id="demo-inicio" style="color:#FFB703;text-decoration:none">Volver al inicio</a></div>
