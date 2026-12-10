@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>Arandela de cárter (tapón) · Taller Andes</title>
+<meta content="noindex" name="robots"/>
+<meta content="#16191D" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="../../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="style" href="../../../build/assets/portal-CbUlLYn3.css" rel="preload"/><link as="script" href="../../../build/assets/portal-C7iQRZBg.js" rel="modulepreload"/><link href="../../../build/assets/portal-CbUlLYn3.css" rel="stylesheet"/><script src="../../../build/assets/portal-C7iQRZBg.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../index.html"><span aria-hidden="true" class="mark"></span>TALLER <b>ANDES</b> <small>TALLER</small></a>
+<div class="top-actions">
+<a class="link" href="../../en-vivo/index.html">En vivo </a>
+<a class="link" href="../../clientes/index.html">Clientes</a> <a class="link" href="../../turnos/index.html" title="5 pedidos por responder">Turnos <span class="badge-vivo pend">5</span></a><a class="link" href="../../agenda/index.html">Agenda</a> <a class="link" href="../index.html">Stock</a> <a class="link" href="../../comprobantes/index.html">Comprobantes</a> <a class="link" href="../../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
+<form action="#" class="inline" method="POST"><button class="btn sm ghost" style="color:var(--bar-fg)">Salir</button></form>
+</div>
+</div>
+</header>
+<main>
+<div class="wrap" style="padding-block:28px 64px;display:flex;flex-direction:column;gap:22px">
+<div>
+<a class="muted" href="../categoria-otros/index.html">← Otros</a>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end;margin-top:6px">
+<div><span class="mono muted">OTR-0003</span> <h1>Arandela de cárter (tapón)</h1>
+<p class="muted">Genérica · M14 · Ubicación: Varios</p></div>
+<div class="row-actions"><a class="btn ghost" data-demo-off="1" href="#">Editar</a>
+<form action="#" data-confirmar="¿Dar de baja este repuesto?" method="POST"> <button class="btn ghost">Dar de baja</button></form></div>
+</div>
+</div>
+<div class="kpis">
+<div class="kpi"><span class="label">Stock</span><b>40 u.</b></div>
+<div class="kpi"><span class="label">Mínimo</span><b>10 u.</b></div>
+<div class="kpi"><span class="label">Costo</span><b style="font-size:1.6rem">$ 400</b></div>
+<div class="kpi"><span class="label">Al cliente</span><b style="font-size:1.6rem">$ 900</b></div>
+</div>
+<p><span class="label">Para</span> VW, Fiat, Chevrolet</p>
+<div class="grid2">
+<form action="#" class="form-grid box" method="POST">
+ <input name="tipo" type="hidden" value="ingreso"/>
+<h3 class="full">Entró mercadería</h3>
+<div class="field"><label for="iCant">Cantidad (Unidad)</label><input id="iCant" inputmode="decimal" name="cantidad" required=""/></div>
+<div class="field"><label for="iPrecio">Costo unitario ($)</label><input id="iPrecio" inputmode="decimal" name="precio_unitario" value="400.00"/></div>
+<div class="field full"><label for="iDet">Proveedor o factura</label><input id="iDet" maxlength="160" name="detalle" placeholder="Distribuidora, factura A 0003-00012345"/></div>
+<label class="check full"><input checked="" name="actualizar_costo" type="checkbox" value="1"/> Usar este costo como precio de costo del repuesto</label>
+<div class="full"><button class="btn">Sumar al stock</button></div>
+</form>
+<form action="#" class="form-grid box" method="POST">
+ <input name="tipo" type="hidden" value="ajuste"/>
+<h3 class="full">Conteo del estante</h3>
+<div class="field"><label for="aCant">Hay en el estante</label><input id="aCant" inputmode="decimal" name="cantidad" placeholder="40" required=""/></div>
+<div class="field"><label for="aDet">Motivo</label><input id="aDet" maxlength="160" name="detalle" placeholder="Inventario mensual"/></div>
+<p class="full hint muted">Se ajusta el stock a lo que contaste y queda anotada la diferencia.</p>
+<div class="full"><button class="btn ghost">Ajustar stock</button></div>
+</form>
+</div>
+<section class="block"><h2>Movimientos</h2>
+<div style="overflow-x:auto"><table class="data">
+<thead><tr><th>Fecha</th><th>Movimiento</th><th>Detalle</th><th>Cant.</th><th>Queda</th></tr></thead>
+<tbody>
+<tr>
+<td class="mono" style="white-space:nowrap">09/12/2026 21:43</td>
+<td>Compra / ingreso</td>
+<td>Stock inicial (ejemplo)</td>
+<td class="mono" style="white-space:nowrap;color:var(--ok)">+40</td>
+<td class="mono">40</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</div>
+</main>
+<div id="demo-aviso" style="position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:99999;background:#111418;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;white-space:nowrap">
+<span>Demo con datos ficticios</span><a href="#" id="demo-inicio" style="color:#FFB703;text-decoration:none">Volver al inicio</a></div>
+<script>
+(function(){
+  var root=document.currentScript?null:null;
+  var depth=location.pathname.replace(/\/[^\/]*$/,'').split('/');
+  // El inicio de la demo es la carpeta que contiene "plataforma/" y "taller-andes/".
+  var p=location.pathname, i=Math.max(p.indexOf('/plataforma/'),p.indexOf('/taller-andes/'));
+  document.getElementById('demo-inicio').href=(i>=0?p.slice(0,i):'')+'/index.html';
+  function aviso(){var d=document.getElementById('demo-aviso');var s=d.firstChild;var t=s.textContent;s.textContent='En la demo no se guardan cambios';d.style.background='#9A3412';setTimeout(function(){s.textContent=t;d.style.background='#111418'},2200);}
+  document.addEventListener('submit',function(e){e.preventDefault();e.stopPropagation();aviso();},true);
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo-off]');if(a){e.preventDefault();aviso();}},true);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>Nuevo repuesto · Taller Andes</title>
+<meta content="noindex" name="robots"/>
+<meta content="#16191D" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="../../../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="style" href="../../../../build/assets/portal-CbUlLYn3.css" rel="preload"/><link as="script" href="../../../../build/assets/portal-C7iQRZBg.js" rel="modulepreload"/><link href="../../../../build/assets/portal-CbUlLYn3.css" rel="stylesheet"/><script src="../../../../build/assets/portal-C7iQRZBg.js" type="module"></script><style>:root{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}}:root[data-theme="dark"]{--accent:#E85D04;--accent-ink:#16191D;--accent-on-dark:#E85D04}</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../../index.html"><span aria-hidden="true" class="mark"></span>TALLER <b>ANDES</b> <small>TALLER</small></a>
+<div class="top-actions">
+<a class="link" href="../../../en-vivo/index.html">En vivo </a>
+<a class="link" href="../../../clientes/index.html">Clientes</a> <a class="link" href="../../../turnos/index.html" title="5 pedidos por responder">Turnos <span class="badge-vivo pend">5</span></a><a class="link" href="../../../agenda/index.html">Agenda</a> <a class="link" href="../../index.html">Stock</a> <a class="link" href="../../../comprobantes/index.html">Comprobantes</a> <a class="link" href="../../../datos/index.html" title="Datos del taller">Datos</a><a class="link" href="../../../sitio/index.html" title="Secciones, textos, colores y fotos del sitio">Sitio web</a> <a class="link" href="../../../usuarios/index.html" title="Usuarios del taller y sus permisos">Usuarios</a> <a class="link" href="../../../cuenta/index.html" title="Tu nombre y tu contraseña">Mi cuenta</a>
+<form action="#" class="inline" method="POST"><button class="btn sm ghost" style="color:var(--bar-fg)">Salir</button></form>
+</div>
+</div>
+</header>
+<main>
+<div class="wrap" style="padding-block:28px 64px;max-width:920px">
+<a class="muted" href="../../index.html">← Stock de repuestos</a>
+<h1 style="margin-top:6px">Nuevo repuesto</h1>
+<form action="#" class="form-grid box" method="POST" novalidate="" style="margin-top:18px">
+ <div class="field full"><label for="nombre">Nombre</label><input id="nombre" maxlength="120" name="nombre" placeholder="Filtro de aceite" required="" value=""/></div>
+<div class="field"><label for="categoria">Categoría</label><select id="categoria" name="categoria">
+<option selected="" value="aceites">Aceites y fluidos</option><option value="filtros">Filtros</option><option value="distribucion">Kits de distribución</option><option value="encendido">Bujías y encendido</option><option value="frenos">Frenos</option><option value="suspension">Suspensión y dirección</option><option value="refrigeracion">Refrigeración</option><option value="embrague">Embrague</option><option value="correas">Correas y tensores</option><option value="electricidad">Baterías y electricidad</option><option value="otros">Otros</option></select></div>
+<div class="field"><label for="codigo">Código interno</label><input class="mono" id="codigo" maxlength="30" name="codigo" placeholder="Vacío: se arma solo (FIL-0001)" value=""/></div>
+<div class="field"><label for="marca">Marca</label><input id="marca" list="marcas" maxlength="60" name="marca" placeholder="Mann, Fram, NGK, SKF…" value=""/></div>
+<div class="field"><label for="numero_parte">Número de parte del fabricante</label><input class="mono" id="numero_parte" maxlength="60" name="numero_parte" placeholder="W 712/75" value=""/></div>
+<div class="field full"><label for="compatibilidad">Para qué autos</label><input id="compatibilidad" maxlength="255" name="compatibilidad" placeholder="VW Gol Trend / Voyage / Suran 1.6" value=""/>
+<span class="hint">Sirve para encontrarlo buscando por modelo.</span></div>
+<div class="field"><label for="unidad">Se cuenta por</label><select id="unidad" name="unidad">
+<option selected="" value="unidad">Unidad</option><option value="litro">Litro</option><option value="juego">Juego</option><option value="kit">Kit</option></select>
+<span class="hint">El aceite suelto conviene por litro; las pastillas, por juego.</span></div>
+<div class="field"><label for="ubicacion">Ubicación</label><input id="ubicacion" maxlength="40" name="ubicacion" placeholder="Estante A2" value=""/></div>
+<div class="field"><label for="stock_inicial">Stock con el que arranca</label><input id="stock_inicial" inputmode="decimal" name="stock_inicial" placeholder="0" value=""/></div>
+<div class="field"><label for="stock_minimo">Stock mínimo</label><input id="stock_minimo" inputmode="decimal" name="stock_minimo" placeholder="0" value=""/>
+<span class="hint">Cuando el stock llega a este número, aparece en "Para reponer".</span></div>
+<div class="field"><label for="precio_costo">Precio de costo ($)</label><input id="precio_costo" inputmode="decimal" name="precio_costo" value=""/></div>
+<div class="field"><label for="precio_venta">Precio al cliente ($)</label><input id="precio_venta" inputmode="decimal" name="precio_venta" value=""/>
+<span class="hint">Se completa solo al usarlo en una visita.</span></div>
+<div class="full"><button class="btn">Cargar repuesto</button></div>
+</form>
+<datalist id="marcas"><option value="Mann"><option value="Fram"><option value="Wega"><option value="Mahle"><option value="Bosch"><option value="NGK"><option value="Champion"><option value="Denso"><option value="SKF"><option value="Gates"><option value="Dayco"><option value="Contitech"><option value="Fras-le"><option value="Jurid"><option value="Fremax"><option value="Monroe"><option value="Corven"><option value="Fric-Rot"><option value="Sachs"><option value="LuK"><option value="Valeo"><option value="Moura"><option value="Willard"><option value="Philips"><option value="Osram"><option value="Shell"><option value="YPF"><option value="Total"><option value="Castrol"><option value="Mobil"><option value="Motul"><option value="Paraflu"></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></datalist>
+</div>
+</main>
+<div id="demo-aviso" style="position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:99999;background:#111418;color:#fff;font:13px/1.3 system-ui,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;white-space:nowrap">
+<span>Demo con datos ficticios</span><a href="#" id="demo-inicio" style="color:#FFB703;text-decoration:none">Volver al inicio</a></div>
+<script>
+(function(){
+  var root=document.currentScript?null:null;
+  var depth=location.pathname.replace(/\/[^\/]*$/,'').split('/');
+  // El inicio de la demo es la carpeta que contiene "plataforma/" y "taller-andes/".
+  var p=location.pathname, i=Math.max(p.indexOf('/plataforma/'),p.indexOf('/taller-andes/'));
+  document.getElementById('demo-inicio').href=(i>=0?p.slice(0,i):'')+'/index.html';
+  function aviso(){var d=document.getElementById('demo-aviso');var s=d.firstChild;var t=s.textContent;s.textContent='En la demo no se guardan cambios';d.style.background='#9A3412';setTimeout(function(){s.textContent=t;d.style.background='#111418'},2200);}
+  document.addEventListener('submit',function(e){e.preventDefault();e.stopPropagation();aviso();},true);
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-demo-off]');if(a){e.preventDefault();aviso();}},true);
+})();
+</script>
+</body>
+</html>
